@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#1b264e" />
+      <stop offset="60%" stop-color="#0b1228" />
+      <stop offset="100%" stop-color="#050814" />
+    </radialGradient>
+    <linearGradient id="harmonyWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)" />
+  <g opacity="0.2" stroke="#93c5fd" stroke-width="1" fill="none">
+    <line x1="60" y1="225" x2="740" y2="225" stroke-dasharray="4 6" />
+    <circle cx="400" cy="225" r="165" />
+    <circle cx="400" cy="225" r="115" stroke-dasharray="5 5" />
+  </g>
+  <path d="M 60 155 Q 145 75 230 155 T 400 155 T 570 155 T 740 155" fill="none" stroke="#fde68a" stroke-width="3" opacity="0.75" />
+  <path d="M 60 295 Q 145 215 230 295 T 400 295 T 570 295 T 740 295" fill="none" stroke="#7dd3fc" stroke-width="3" opacity="0.75" />
+  <path d="M 60 225 Q 145 145 230 225 T 400 225 T 570 225 T 740 225" fill="none" stroke="url(#harmonyWave)" stroke-width="6" stroke-linecap="round" />
+  <g fill="#fffbeb">
+    <circle cx="230" cy="225" r="7" />
+    <circle cx="400" cy="225" r="11" />
+    <circle cx="570" cy="225" r="7" />
+  </g>
+  <rect x="95" y="72" width="610" height="306" rx="36" fill="none" stroke="#fde68a" stroke-width="1.4" stroke-dasharray="8 8" opacity="0.45" />
+</svg>

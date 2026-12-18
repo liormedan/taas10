@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg842" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#453618"/>
+      <stop offset="44%" stop-color="#19284f"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <filter id="f842"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg842)"/>
+  <g filter="url(#f842)">
+    <ellipse cx="400" cy="96" rx="220" ry="56" fill="rgba(255,248,220,0.28)" stroke="#fff6d6" stroke-width="3"/>
+    <line x1="70" y1="205" x2="730" y2="205" stroke="#fae09b" stroke-width="7" stroke-dasharray="16 8"/>
+  </g>
+  <g opacity="0.65" stroke="#fde68a" stroke-width="3">
+    <line x1="250" y1="155" x2="250" y2="248"/>
+    <line x1="400" y1="155" x2="400" y2="248"/>
+    <line x1="550" y1="155" x2="550" y2="248"/>
+  </g>
+  <g>
+    <rect x="135" y="248" width="530" height="46" rx="16" fill="rgba(165,180,252,0.22)" stroke="#a5b4fc" stroke-width="2.4"/>
+    <rect x="165" y="310" width="470" height="46" rx="16" fill="rgba(124,184,232,0.2)" stroke="#7cb8e8" stroke-width="2.2"/>
+    <rect x="195" y="372" width="410" height="44" rx="16" fill="rgba(148,163,184,0.18)" stroke="#94a3b8" stroke-width="2"/>
+  </g>
+</svg>

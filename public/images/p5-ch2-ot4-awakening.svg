@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs><linearGradient id="b524" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#050814"/><stop offset="60%" stop-color="#14224a"/><stop offset="100%" stop-color="#3c3763"/></linearGradient><filter id="g524"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1280" height="720" fill="url(#b524)"/>
+  <line x1="100" y1="265" x2="1180" y2="265" stroke="#fae09b" stroke-width="4" stroke-dasharray="14 10"/>
+  <g stroke="#fae09b" stroke-width="6" stroke-dasharray="12 8" filter="url(#g524)">
+    <line x1="340" y1="560" x2="340" y2="320"/><line x1="540" y1="560" x2="540" y2="320"/>
+    <line x1="740" y1="560" x2="740" y2="320"/><line x1="940" y1="560" x2="940" y2="320"/>
+  </g>
+  <g fill="#fae09b" filter="url(#g524)">
+    <circle cx="340" cy="310" r="24"/><circle cx="540" cy="310" r="24"/><circle cx="740" cy="310" r="24"/><circle cx="940" cy="310" r="24"/>
+  </g>
+</svg>

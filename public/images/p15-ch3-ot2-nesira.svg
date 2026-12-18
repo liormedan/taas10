@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg1532" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#2a2852"/>
+      <stop offset="55%" stop-color="#111a38"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <linearGradient id="cut1532" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#fff8de" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#fae09b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fae09b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow1532">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1532)"/>
+  <g filter="url(#glow1532)">
+    <path d="M 475 90 A 135 135 0 0 1 475 360 Z" fill="rgba(250,224,155,0.28)" stroke="#fae09b" stroke-width="3.5"/>
+    <path d="M 325 90 A 135 135 0 0 0 325 360 Z" fill="rgba(165,180,252,0.28)" stroke="#a5b4fc" stroke-width="3.5"/>
+    <rect x="394" y="38" width="12" height="374" rx="6" fill="url(#cut1532)"/>
+    <circle cx="400" cy="225" r="18" fill="#fff8de"/>
+  </g>
+</svg>

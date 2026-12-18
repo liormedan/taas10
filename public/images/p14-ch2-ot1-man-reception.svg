@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="60%" r="65%">
+      <stop offset="0%" stop-color="#1b2c5c" />
+      <stop offset="60%" stop-color="#0d142c" />
+      <stop offset="100%" stop-color="#060915" />
+    </radialGradient>
+    <radialGradient id="cupGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.8" />
+      <stop offset="55%" stop-color="#f4c553" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow4" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)" />
+  <!-- Central Receiving Chalice / Bowl (YISSUT) -->
+  <circle cx="400" cy="175" r="135" fill="url(#cupGlow)" />
+  <path d="M 225 145 Q 400 285 575 145" fill="rgba(244,197,83,0.14)" stroke="#fae09b" stroke-width="3" filter="url(#glow4)" />
+  <ellipse cx="400" cy="145" rx="175" ry="34" fill="rgba(255,246,214,0.12)" stroke="#fff6d6" stroke-width="2" />
+  <!-- Ascending Streams of MAN Sparks -->
+  <path d="M 260 410 Q 315 310 355 210" fill="none" stroke="#7cb8e8" stroke-width="2.2" stroke-dasharray="6 5" />
+  <path d="M 400 420 L 400 185" fill="none" stroke="#fae09b" stroke-width="3" filter="url(#glow4)" />
+  <path d="M 540 410 Q 485 310 445 210" fill="none" stroke="#a5b4fc" stroke-width="2.2" stroke-dasharray="6 5" />
+  <!-- Luminous Sparks -->
+  <g filter="url(#glow4)">
+    <circle cx="400" cy="360" r="7" fill="#93c5fd" />
+    <circle cx="400" cy="295" r="9" fill="#fae09b" />
+    <circle cx="400" cy="160" r="14" fill="#fff6d6" />
+    <circle cx="315" cy="325" r="5.5" fill="#93c5fd" />
+    <circle cx="485" cy="325" r="5.5" fill="#c7d2fe" />
+    <circle cx="348" cy="255" r="5" fill="#fae09b" />
+    <circle cx="452" cy="255" r="5" fill="#fae09b" />
+  </g>
+  <!-- Lower Horizon Arc -->
+  <path d="M 120 420 Q 400 355 680 420" fill="none" stroke="#60a5fa" stroke-width="2" stroke-opacity="0.55" />
+</svg>

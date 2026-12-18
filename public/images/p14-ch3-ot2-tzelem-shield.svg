@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg8" cx="50%" cy="54%" r="66%">
+      <stop offset="0%" stop-color="#222e62" />
+      <stop offset="58%" stop-color="#0f1734" />
+      <stop offset="100%" stop-color="#060916" />
+    </radialGradient>
+    <radialGradient id="shieldCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#f4c553" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beamTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="glow8" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg8)" />
+  <!-- Powerful Light Beam Descending From Above -->
+  <polygon points="355,0 445,0 422,125 378,125" fill="url(#beamTop)" filter="url(#glow8)" />
+  <!-- Outer Makif Tzelem Shield (Sacred Hexagram & Halo) -->
+  <circle cx="400" cy="252" r="158" fill="url(#shieldCore)" opacity="0.55" />
+  <circle cx="400" cy="252" r="146" fill="none" stroke="#a5b4fc" stroke-width="3" stroke-dasharray="10 7" filter="url(#glow8)" />
+  <circle cx="400" cy="252" r="112" fill="rgba(244,197,83,0.1)" stroke="#fae09b" stroke-width="3" filter="url(#glow8)" />
+  <!-- Sacred Protective Geometry Inside Tzelem -->
+  <polygon points="400,126 508,314 292,314" fill="none" stroke="#fae09b" stroke-width="1.6" stroke-opacity="0.55" />
+  <polygon points="400,378 508,190 292,190" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-opacity="0.55" />
+  <!-- Protected Inner Vessel Core -->
+  <circle cx="400" cy="252" r="64" fill="rgba(255,246,214,0.22)" stroke="#fff6d6" stroke-width="2.6" filter="url(#glow8)" />
+  <circle cx="400" cy="252" r="24" fill="#fff8de" filter="url(#glow8)" />
+</svg>

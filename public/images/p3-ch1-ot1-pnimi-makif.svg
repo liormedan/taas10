@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="b311" cx="50%" cy="50%" r="68%"><stop offset="0%" stop-color="#22315e"/><stop offset="68%" stop-color="#090f22"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <radialGradient id="c311" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="45%" stop-color="#fae09b"/><stop offset="100%" stop-color="#d49d3a" stop-opacity="0"/></radialGradient>
+    <filter id="g311"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#b311)"/>
+  <circle cx="640" cy="360" r="295" fill="none" stroke="#fae09b" stroke-width="5" opacity="0.6" filter="url(#g311)"/>
+  <circle cx="640" cy="360" r="245" fill="none" stroke="#fae09b" stroke-width="3.5" stroke-dasharray="18 12" opacity="0.5"/>
+  <circle cx="640" cy="360" r="195" fill="none" stroke="#7cb8e8" stroke-width="3" opacity="0.45"/>
+  <circle cx="640" cy="360" r="150" fill="rgba(111,178,247,0.16)" stroke="#ffffff" stroke-width="4" filter="url(#g311)"/>
+  <circle cx="640" cy="360" r="120" fill="url(#c311)"/>
+</svg>

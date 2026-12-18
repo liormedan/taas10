@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg943" cx="50%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#4d3d18"/>
+      <stop offset="42%" stop-color="#152248"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <filter id="glow943">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg943)"/>
+  <g filter="url(#glow943)">
+    <path d="M 260 400 L 260 220 A 140 140 0 0 1 540 220 L 540 400" fill="rgba(250,224,155,0.1)" stroke="#fae09b" stroke-width="4"/>
+    <path d="M 305 400 L 305 230 A 95 95 0 0 1 495 230 L 495 400" fill="rgba(124,184,232,0.1)" stroke="#7cb8e8" stroke-width="2.5"/>
+    <line x1="400" y1="395" x2="400" y2="115" stroke="#fff6d6" stroke-width="6"/>
+    <ellipse cx="400" cy="92" rx="135" ry="40" fill="rgba(255,246,214,0.3)" stroke="#fff6d6" stroke-width="3.5"/>
+    <circle cx="400" cy="92" r="24" fill="#fff6d6"/>
+    <circle cx="400" cy="92" r="56" fill="none" stroke="#fae09b" stroke-width="2" stroke-dasharray="6 6"/>
+  </g>
+</svg>

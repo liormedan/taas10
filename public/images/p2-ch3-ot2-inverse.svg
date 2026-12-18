@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg232" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#1c2952"/><stop offset="70%" stop-color="#090f22"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <filter id="g232"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg232)"/>
+  <path d="M 320 120 L 320 600" stroke="#7cb8e8" stroke-width="8" filter="url(#g232)"/>
+  <polygon points="320,625 298,585 342,585" fill="#7cb8e8"/>
+  <path d="M 960 600 L 960 120" stroke="#fae09b" stroke-width="8" filter="url(#g232)"/>
+  <polygon points="960,95 938,135 982,135" fill="#fff6d6"/>
+  <g fill="rgba(244,197,83,0.18)" stroke="#fae09b" stroke-width="3">
+    <rect x="440" y="105" width="400" height="82" rx="20"/>
+    <rect x="440" y="210" width="400" height="82" rx="20"/>
+    <rect x="440" y="315" width="400" height="82" rx="20"/>
+    <rect x="440" y="420" width="400" height="82" rx="20"/>
+    <rect x="440" y="525" width="400" height="82" rx="20"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="52%" r="68%">
+      <stop offset="0%" stop-color="#223166" />
+      <stop offset="55%" stop-color="#0d1430" />
+      <stop offset="100%" stop-color="#050816" />
+    </radialGradient>
+    <radialGradient id="portalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="40%" stop-color="#fae09b" stop-opacity="0.62" />
+      <stop offset="78%" stop-color="#7cb8e8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#050816" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <circle cx="400" cy="235" r="195" fill="url(#portalGlow)" />
+  <path d="M275 405 L275 215 A125 125 0 0 1 525 215 L525 405" fill="none" stroke="#fae09b" stroke-width="4" filter="url(#glow)" />
+  <path d="M305 405 L305 220 A95 95 0 0 1 495 220 L495 405" fill="none" stroke="#7cb8e8" stroke-width="2.2" stroke-opacity="0.8" />
+  <g stroke="#fff8dc" stroke-width="1.8" stroke-opacity="0.72">
+    <line x1="400" y1="220" x2="400" y2="115" />
+    <line x1="400" y1="220" x2="452" y2="128" />
+    <line x1="400" y1="220" x2="492" y2="165" />
+    <line x1="400" y1="220" x2="505" y2="215" />
+    <line x1="400" y1="220" x2="492" y2="268" />
+    <line x1="400" y1="220" x2="455" y2="310" />
+    <line x1="400" y1="220" x2="400" y2="325" />
+    <line x1="400" y1="220" x2="345" y2="310" />
+    <line x1="400" y1="220" x2="308" y2="268" />
+    <line x1="400" y1="220" x2="295" y2="215" />
+    <line x1="400" y1="220" x2="308" y2="165" />
+    <line x1="400" y1="220" x2="348" y2="128" />
+    <line x1="400" y1="220" x2="426" y2="118" />
+  </g>
+  <circle cx="400" cy="220" r="24" fill="#fff8dc" filter="url(#glow)" />
+  <line x1="165" y1="405" x2="635" y2="405" stroke="#fae09b" stroke-width="2.4" stroke-opacity="0.7" />
+</svg>

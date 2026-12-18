@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs><radialGradient id="b421" cx="50%" cy="50%" r="68%"><stop offset="0%" stop-color="#22315e"/><stop offset="70%" stop-color="#090f22"/><stop offset="100%" stop-color="#050814"/></radialGradient><filter id="g421"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1280" height="720" fill="url(#b421)"/>
+  <path d="M 100 220 Q 370 110 640 220 T 1180 220" fill="none" stroke="#fff6d6" stroke-width="10" filter="url(#g421)"/>
+  <path d="M 100 360 Q 370 250 640 360 T 1180 360" fill="none" stroke="#fae09b" stroke-width="8" filter="url(#g421)"/>
+  <path d="M 100 500 Q 370 390 640 500 T 1180 500" fill="none" stroke="#7cb8e8" stroke-width="6" filter="url(#g421)"/>
+</svg>

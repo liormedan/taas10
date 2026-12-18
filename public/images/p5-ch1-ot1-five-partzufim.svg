@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs><linearGradient id="b511" x1="100%" y1="0%" x2="0%" y2="0%"><stop offset="0%" stop-color="#4e3d19"/><stop offset="55%" stop-color="#142144"/><stop offset="100%" stop-color="#050814"/></linearGradient><filter id="g511"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1280" height="720" fill="url(#b511)"/>
+  <g filter="url(#g511)">
+    <rect x="970" y="95" width="165" height="535" rx="30" fill="rgba(255,248,220,0.34)" stroke="#ffffff" stroke-width="4"/>
+    <rect x="760" y="185" width="165" height="445" rx="30" fill="rgba(244,197,83,0.28)" stroke="#fae09b" stroke-width="3.5"/>
+    <rect x="550" y="275" width="165" height="355" rx="30" fill="rgba(165,180,252,0.26)" stroke="#a5b4fc" stroke-width="3.5"/>
+    <rect x="340" y="365" width="165" height="265" rx="30" fill="rgba(111,178,247,0.24)" stroke="#7cb8e8" stroke-width="3"/>
+    <rect x="130" y="455" width="165" height="175" rx="30" fill="rgba(148,163,184,0.22)" stroke="#94a3b8" stroke-width="3"/>
+  </g>
+</svg>

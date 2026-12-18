@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#1e3160"/>
+      <stop offset="55%" stop-color="#0e172c"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </radialGradient>
+    <linearGradient id="arcGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d6"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="arcBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="g4"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <circle cx="400" cy="88" r="36" fill="#fffbeb" opacity="0.9" filter="url(#g4)"/>
+  <!-- Three symmetrical opening arcs -->
+  <path d="M 400 124 Q 600 175 615 350" fill="none" stroke="url(#arcGold)" stroke-width="5" stroke-linecap="round" filter="url(#g4)"/>
+  <path d="M 400 124 L 400 365" fill="none" stroke="#fff6d6" stroke-width="5" stroke-linecap="round" filter="url(#g4)"/>
+  <path d="M 400 124 Q 200 175 185 350" fill="none" stroke="url(#arcBlue)" stroke-width="5" stroke-linecap="round" filter="url(#g4)"/>
+  <!-- Three glowing lotus-like nodes -->
+  <g filter="url(#g4)">
+    <circle cx="615" cy="350" r="28" fill="rgba(250,224,155,0.22)" stroke="#fde68a" stroke-width="2.5"/>
+    <circle cx="400" cy="365" r="32" fill="rgba(255,251,235,0.26)" stroke="#fffbeb" stroke-width="2.5"/>
+    <circle cx="185" cy="350" r="28" fill="rgba(147,197,253,0.22)" stroke="#93c5fd" stroke-width="2.5"/>
+  </g>
+  <circle cx="400" cy="235" r="165" fill="none" stroke="#fde68a" stroke-width="1" opacity="0.25"/>
+</svg>

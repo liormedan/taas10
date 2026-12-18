@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg10" cx="50%" cy="22%" r="80%">
+      <stop offset="0%" stop-color="#1e305e"/>
+      <stop offset="58%" stop-color="#0d152a"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </radialGradient>
+    <filter id="g10"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg10)"/>
+  <!-- Tree of Atzilut nourished by Dikna -->
+  <g stroke="#fde68a" stroke-width="2.4" fill="none" opacity="0.8">
+    <path d="M 400 95 Q 520 140 555 215"/>
+    <path d="M 400 95 Q 280 140 245 215" stroke="#93c5fd"/>
+    <path d="M 555 215 Q 500 285 400 335"/>
+    <path d="M 245 215 Q 300 285 400 335" stroke="#93c5fd"/>
+    <line x1="400" y1="95" x2="400" y2="335" stroke="#fff6d6" stroke-width="2.8"/>
+    <line x1="245" y1="215" x2="555" y2="215" stroke="#fff6d6" stroke-width="1.8" stroke-dasharray="6 5"/>
+  </g>
+  <!-- Top Crown (Arich Anpin + Dikna) -->
+  <circle cx="400" cy="95" r="44" fill="rgba(255,246,214,0.22)" stroke="#fff6d6" stroke-width="2.8" filter="url(#g10)"/>
+  <circle cx="400" cy="95" r="18" fill="#fffbeb" filter="url(#g10)"/>
+  <!-- Abba (Right) & Ima (Left) -->
+  <circle cx="555" cy="215" r="36" fill="rgba(253,230,138,0.2)" stroke="#fde68a" stroke-width="2.5" filter="url(#g10)"/>
+  <circle cx="245" cy="215" r="36" fill="rgba(147,197,253,0.2)" stroke="#93c5fd" stroke-width="2.5" filter="url(#g10)"/>
+  <!-- Zeir Anpin & Nukva (Bottom Heart) -->
+  <circle cx="400" cy="335" r="46" fill="rgba(167,243,208,0.18)" stroke="#a7f3d0" stroke-width="2.6" filter="url(#g10)"/>
+  <circle cx="400" cy="335" r="16" fill="#fffbeb" opacity="0.9"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg241" cx="50%" cy="18%" r="72%"><stop offset="0%" stop-color="#fff8de" stop-opacity="0.45"/><stop offset="45%" stop-color="#142044"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <filter id="g241"><feGaussianBlur stdDeviation="11" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg241)"/>
+  <rect x="240" y="55" width="800" height="72" rx="36" fill="#fff6d6" opacity="0.9" filter="url(#g241)"/>
+  <g stroke="#ffffff" stroke-width="7" opacity="0.85" filter="url(#g241)">
+    <line x1="340" y1="127" x2="340" y2="335"/><line x1="640" y1="127" x2="640" y2="335"/><line x1="940" y1="127" x2="940" y2="335"/>
+  </g>
+  <rect x="235" y="335" width="210" height="275" rx="36" fill="rgba(248,113,113,0.28)" stroke="#f87171" stroke-width="4.5" filter="url(#g241)"/>
+  <rect x="535" y="335" width="210" height="275" rx="36" fill="rgba(111,178,247,0.28)" stroke="#7cb8e8" stroke-width="4.5" filter="url(#g241)"/>
+  <rect x="835" y="335" width="210" height="275" rx="36" fill="rgba(255,248,220,0.3)" stroke="#fff6d6" stroke-width="4.5" filter="url(#g241)"/>
+</svg>

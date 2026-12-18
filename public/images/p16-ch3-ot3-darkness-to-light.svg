@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1633" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050712"/>
+      <stop offset="48%" stop-color="#132042"/>
+      <stop offset="100%" stop-color="#5c4519"/>
+    </linearGradient>
+    <radialGradient id="burst1633" cx="68%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#fae09b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#132042" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow1633"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1633)"/>
+  <circle cx="545" cy="225" r="220" fill="url(#burst1633)"/>
+  <g filter="url(#glow1633)">
+    <!-- Dark vortex transforming through prism into radiant crystal -->
+    <circle cx="190" cy="225" r="78" fill="rgba(15,23,42,0.88)" stroke="#64748b" stroke-width="3"/>
+    <circle cx="190" cy="225" r="46" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+    <!-- Central Masach prism -->
+    <polygon points="385,120 425,225 385,330 345,225" fill="rgba(124,184,232,0.34)" stroke="#7cb8e8" stroke-width="3"/>
+    <!-- Radiant golden vessel -->
+    <polygon points="565,125 655,225 565,325 475,225" fill="rgba(255,248,220,0.34)" stroke="#fff6d6" stroke-width="3.2"/>
+    <circle cx="565" cy="225" r="34" fill="#fff8de"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="b312" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#4e3d19"/><stop offset="35%" stop-color="#142144"/><stop offset="100%" stop-color="#050814"/></linearGradient>
+    <filter id="g312"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#b312)"/>
+  <polygon points="400,0 880,0 780,235 500,235" fill="#fae09b" opacity="0.55" filter="url(#g312)"/>
+  <rect x="380" y="230" width="520" height="32" rx="16" fill="#fff6d6" filter="url(#g312)"/>
+  <rect x="460" y="268" width="360" height="360" rx="44" fill="rgba(111,178,247,0.15)" stroke="#7cb8e8" stroke-width="4"/>
+  <rect x="605" y="264" width="70" height="335" rx="30" fill="#fff6d6" opacity="0.82" filter="url(#g312)"/>
+  <path d="M 410 260 Q 250 440 430 620" fill="none" stroke="#fae09b" stroke-width="4" stroke-dasharray="14 10" opacity="0.7"/>
+  <path d="M 870 260 Q 1030 440 850 620" fill="none" stroke="#fae09b" stroke-width="4" stroke-dasharray="14 10" opacity="0.7"/>
+</svg>

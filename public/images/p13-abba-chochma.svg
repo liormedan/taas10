@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg2" cx="55%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#222a54" />
+      <stop offset="55%" stop-color="#0d142c" />
+      <stop offset="100%" stop-color="#050814" />
+    </radialGradient>
+    <radialGradient id="sparkCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="25%" stop-color="#fde68a" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#f59e0b" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rayGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#fef3c7" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)" />
+  <g stroke="#fde68a" stroke-opacity="0.2" fill="none">
+    <circle cx="460" cy="220" r="70" />
+    <circle cx="460" cy="220" r="125" stroke-dasharray="5 7" />
+    <circle cx="460" cy="220" r="185" />
+  </g>
+  <g stroke="#fef3c7" stroke-width="1.4" opacity="0.45">
+    <line x1="460" y1="60" x2="460" y2="380" />
+    <line x1="300" y1="220" x2="620" y2="220" />
+    <line x1="347" y1="107" x2="573" y2="333" />
+    <line x1="573" y1="107" x2="347" y2="333" />
+  </g>
+  <circle cx="460" cy="220" r="135" fill="url(#sparkCore)" />
+  <polygon points="460,150 478,202 530,220 478,238 460,290 442,238 390,220 442,202" fill="#fffbeb" opacity="0.92" />
+  <path d="M 415 220 Q 290 220 175 275" fill="none" stroke="url(#rayGold)" stroke-width="5" stroke-linecap="round" />
+  <circle cx="165" cy="280" r="42" fill="none" stroke="#7dd3fc" stroke-width="2" opacity="0.85" />
+  <circle cx="165" cy="280" r="18" fill="#bae6fd" opacity="0.5" />
+  <g fill="#fde68a" opacity="0.75">
+    <circle cx="140" cy="95" r="2" />
+    <circle cx="670" cy="110" r="2.2" />
+    <circle cx="630" cy="365" r="1.8" />
+    <circle cx="240" cy="135" r="1.5" />
+  </g>
+</svg>

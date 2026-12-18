@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1632" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c2f1a"/>
+      <stop offset="50%" stop-color="#152248"/>
+      <stop offset="100%" stop-color="#080e22"/>
+    </linearGradient>
+    <filter id="glow1632"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1632)"/>
+  <g filter="url(#glow1632)">
+    <!-- Upper sphere -->
+    <circle cx="400" cy="95" r="54" fill="rgba(255,248,220,0.28)" stroke="#fff6d6" stroke-width="3"/>
+    <!-- Lower sphere -->
+    <circle cx="400" cy="355" r="54" fill="rgba(124,184,232,0.26)" stroke="#7cb8e8" stroke-width="3"/>
+    <!-- Intertwined MAN (up) and MAD (down) harmonic curves -->
+    <path d="M360,315 C260,250 260,190 360,130" fill="none" stroke="#a5b4fc" stroke-width="6" stroke-linecap="round"/>
+    <path d="M440,130 C540,190 540,250 440,315" fill="none" stroke="#fae09b" stroke-width="6" stroke-linecap="round"/>
+    <!-- Center resonance diamond -->
+    <polygon points="400,175 450,225 400,275 350,225" fill="rgba(255,248,220,0.24)" stroke="#fff6d6" stroke-width="2.6"/>
+  </g>
+</svg>

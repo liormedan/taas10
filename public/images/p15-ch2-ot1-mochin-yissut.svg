@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg1521" cx="50%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#4e3d19"/>
+      <stop offset="45%" stop-color="#132044"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <linearGradient id="beam1521" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8de"/>
+      <stop offset="55%" stop-color="#fae09b" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7cb8e8" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glow1521">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1521)"/>
+  <g filter="url(#glow1521)">
+    <ellipse cx="400" cy="72" rx="220" ry="36" fill="rgba(255,248,220,0.28)" stroke="#fae09b" stroke-width="3"/>
+    <rect x="235" y="102" width="16" height="150" rx="8" fill="url(#beam1521)"/>
+    <rect x="392" y="102" width="16" height="165" rx="8" fill="url(#beam1521)"/>
+    <rect x="549" y="102" width="16" height="150" rx="8" fill="url(#beam1521)"/>
+    <polygon points="400,210 585,370 215,370" fill="rgba(250,224,155,0.14)" stroke="#fae09b" stroke-width="3"/>
+    <circle cx="557" cy="285" r="42" fill="rgba(250,224,155,0.32)" stroke="#fae09b" stroke-width="3"/>
+    <circle cx="400" cy="312" r="46" fill="rgba(255,248,220,0.42)" stroke="#fff6d6" stroke-width="3.2"/>
+    <circle cx="243" cy="285" r="42" fill="rgba(124,184,232,0.32)" stroke="#7cb8e8" stroke-width="3"/>
+  </g>
+</svg>

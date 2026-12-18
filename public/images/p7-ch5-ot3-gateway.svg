@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg53" cx="50%" cy="48%" r="68%"><stop offset="0%" stop-color="#3c3759"/><stop offset="58%" stop-color="#101836"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <radialGradient id="gateGlow" cx="50%" cy="46%" r="45%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="45%" stop-color="#fae09b" stop-opacity="0.55"/><stop offset="100%" stop-color="#fae09b" stop-opacity="0"/></radialGradient>
+    <filter id="g53"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg53)"/>
+  <rect width="1280" height="720" fill="url(#gateGlow)"/>
+  <rect x="290" y="130" width="130" height="490" rx="28" fill="rgba(111,178,247,0.2)" stroke="#7cb8e8" stroke-width="3.5" filter="url(#g53)"/>
+  <rect x="575" y="80" width="130" height="550" rx="28" fill="rgba(255,248,220,0.34)" stroke="#ffffff" stroke-width="4" filter="url(#g53)"/>
+  <rect x="860" y="130" width="130" height="490" rx="28" fill="rgba(244,197,83,0.22)" stroke="#f4c553" stroke-width="3.5" filter="url(#g53)"/>
+  <path d="M 355 130 Q 640 15 925 130" fill="none" stroke="#fae09b" stroke-width="6" filter="url(#g53)"/>
+</svg>

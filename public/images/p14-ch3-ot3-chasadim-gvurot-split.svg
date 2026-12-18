@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg9" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#1f2a5b" />
+      <stop offset="60%" stop-color="#0e1530" />
+      <stop offset="100%" stop-color="#060915" />
+    </radialGradient>
+    <linearGradient id="streamGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8de" />
+      <stop offset="50%" stop-color="#f4c553" />
+      <stop offset="100%" stop-color="#fae09b" />
+    </linearGradient>
+    <linearGradient id="streamSilver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#93c5fd" />
+    </linearGradient>
+    <filter id="glow9" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg9)" />
+  <!-- Source Orb at Top -->
+  <circle cx="400" cy="68" r="34" fill="rgba(255,246,214,0.22)" stroke="#fff6d6" stroke-width="2.4" filter="url(#glow9)" />
+  <circle cx="400" cy="68" r="14" fill="#fff8de" />
+  <!-- Right Curved River: Chasadim (Warm Gold) -->
+  <path d="M 412 96 C 610 145, 610 295, 418 358" fill="none" stroke="url(#streamGold)" stroke-width="10" stroke-linecap="round" filter="url(#glow9)" />
+  <path d="M 412 96 C 565 155, 565 285, 418 358" fill="none" stroke="#fff6d6" stroke-width="2" stroke-opacity="0.7" />
+  <!-- Left Curved River: Sweetened Gvurot (Indigo-Silver) -->
+  <path d="M 388 96 C 190 145, 190 295, 382 358" fill="none" stroke="url(#streamSilver)" stroke-width="10" stroke-linecap="round" filter="url(#glow9)" />
+  <path d="M 388 96 C 235 155, 235 285, 382 358" fill="none" stroke="#e0e7ff" stroke-width="2" stroke-opacity="0.7" />
+  <!-- Balanced Convergence Star at Bottom -->
+  <circle cx="400" cy="368" r="52" fill="rgba(147,197,253,0.18)" stroke="#fae09b" stroke-width="2.4" filter="url(#glow9)" />
+  <polygon points="400,324 414,354 446,368 414,382 400,412 386,382 354,368 386,354" fill="#fff8de" filter="url(#glow9)" />
+  <!-- Equilibrium Axis -->
+  <line x1="400" y1="104" x2="400" y2="316" stroke="#93c5fd" stroke-width="1.6" stroke-dasharray="5 6" stroke-opacity="0.55" />
+</svg>

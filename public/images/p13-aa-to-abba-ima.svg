@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#1e2952" />
+      <stop offset="55%" stop-color="#0f1733" />
+      <stop offset="100%" stop-color="#060a18" />
+    </radialGradient>
+    <radialGradient id="keterGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95" />
+      <stop offset="40%" stop-color="#f6d365" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#f6d365" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="abbaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#d99b26" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#d99b26" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="imaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d6" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+    <linearGradient id="blueArc" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <g opacity="0.22" stroke="#93c5fd" stroke-width="0.8" fill="none">
+    <circle cx="400" cy="115" r="190" />
+    <circle cx="400" cy="115" r="270" stroke-dasharray="4 8" />
+    <polygon points="400,45 585,320 215,320" stroke="#fde68a" opacity="0.7" />
+  </g>
+  <circle cx="400" cy="115" r="95" fill="url(#keterGlow)" />
+  <circle cx="400" cy="115" r="44" fill="none" stroke="#fff6d6" stroke-width="2" />
+  <circle cx="400" cy="115" r="18" fill="#fffbeb" />
+  <path d="M 432 142 Q 555 180 580 285" fill="none" stroke="url(#goldArc)" stroke-width="4" opacity="0.9" />
+  <path d="M 368 142 Q 245 180 220 285" fill="none" stroke="url(#blueArc)" stroke-width="4" opacity="0.9" />
+  <circle cx="580" cy="295" r="88" fill="url(#abbaGlow)" />
+  <circle cx="580" cy="295" r="46" fill="none" stroke="#fde68a" stroke-width="2" />
+  <circle cx="580" cy="295" r="16" fill="#fef3c7" />
+  <circle cx="220" cy="295" r="88" fill="url(#imaGlow)" />
+  <circle cx="220" cy="295" r="46" fill="none" stroke="#7dd3fc" stroke-width="2" />
+  <circle cx="220" cy="295" r="16" fill="#e0f2fe" />
+  <path d="M 266 295 Q 400 250 534 295" fill="none" stroke="#fff6d6" stroke-width="1.8" stroke-dasharray="6 6" opacity="0.8" />
+  <path d="M 266 295 Q 400 340 534 295" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-dasharray="6 6" opacity="0.8" />
+  <g fill="#fff6d6" opacity="0.7">
+    <circle cx="120" cy="80" r="1.5" />
+    <circle cx="680" cy="92" r="2" />
+    <circle cx="725" cy="210" r="1.5" />
+    <circle cx="95" cy="240" r="1.8" />
+    <circle cx="400" cy="390" r="2" />
+  </g>
+</svg>

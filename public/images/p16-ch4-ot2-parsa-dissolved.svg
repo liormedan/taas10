@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1642" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5e471a"/>
+      <stop offset="50%" stop-color="#293563"/>
+      <stop offset="100%" stop-color="#3c2f18"/>
+    </linearGradient>
+    <radialGradient id="merge1642" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#fae09b" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#293563" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow1642"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1642)"/>
+  <circle cx="400" cy="225" r="230" fill="url(#merge1642)"/>
+  <!-- Dissolving Parsa horizon into stardust -->
+  <g filter="url(#glow1642)">
+    <line x1="80" y1="225" x2="260" y2="225" stroke="#fae09b" stroke-width="3" stroke-dasharray="10 14" opacity="0.55"/>
+    <line x1="540" y1="225" x2="720" y2="225" stroke="#fae09b" stroke-width="3" stroke-dasharray="10 14" opacity="0.55"/>
+    <!-- Two realms merging into one luminous vesica -->
+    <circle cx="400" cy="155" r="105" fill="rgba(255,248,220,0.22)" stroke="#fff6d6" stroke-width="2.6"/>
+    <circle cx="400" cy="295" r="105" fill="rgba(165,180,252,0.22)" stroke="#fae09b" stroke-width="2.6"/>
+    <circle cx="400" cy="225" r="32" fill="#fff8de"/>
+  </g>
+</svg>

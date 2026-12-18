@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg8" cx="50%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#1f2d59"/>
+      <stop offset="60%" stop-color="#0e1529"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </radialGradient>
+    <radialGradient id="halo8" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g8"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg8)"/>
+  <!-- Descending golden mercy rays -->
+  <g stroke="#fde68a" stroke-width="2.5" opacity="0.75" filter="url(#g8)">
+    <line x1="400" y1="45" x2="210" y2="255"/>
+    <line x1="400" y1="45" x2="400" y2="255"/>
+    <line x1="400" y1="45" x2="590" y2="255"/>
+  </g>
+  <circle cx="400" cy="45" r="24" fill="#fffbeb" filter="url(#g8)"/>
+  <!-- 3 sharp/dark polygons being wrapped in warm golden spheres and softened into radiant crystals -->
+  <g>
+    <circle cx="210" cy="270" r="82" fill="url(#halo8)"/>
+    <circle cx="210" cy="270" r="56" fill="none" stroke="#fde68a" stroke-width="2.2"/>
+    <polygon points="210,232 246,270 210,308 174,270" fill="rgba(255,246,214,0.28)" stroke="#fff6d6" stroke-width="2.4" filter="url(#g8)"/>
+
+    <circle cx="400" cy="270" r="90" fill="url(#halo8)"/>
+    <circle cx="400" cy="270" r="62" fill="none" stroke="#fff6d6" stroke-width="2.6"/>
+    <polygon points="400,226 442,270 400,314 358,270" fill="rgba(255,251,235,0.34)" stroke="#fffbeb" stroke-width="2.6" filter="url(#g8)"/>
+
+    <circle cx="590" cy="270" r="82" fill="url(#halo8)"/>
+    <circle cx="590" cy="270" r="56" fill="none" stroke="#fde68a" stroke-width="2.2"/>
+    <polygon points="590,232 626,270 590,308 554,270" fill="rgba(255,246,214,0.28)" stroke="#fff6d6" stroke-width="2.4" filter="url(#g8)"/>
+  </g>
+</svg>

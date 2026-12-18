@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1543" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e3d19"/>
+      <stop offset="38%" stop-color="#19254c"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <linearGradient id="pillar1543" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8de"/>
+      <stop offset="50%" stop-color="#fae09b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7cb8e8" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="glow1543">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1543)"/>
+  <g filter="url(#glow1543)">
+    <path d="M 220 155 A 180 120 0 0 1 580 155" fill="rgba(250,224,155,0.22)" stroke="#fae09b" stroke-width="4"/>
+    <line x1="90" y1="168" x2="710" y2="168" stroke="#c4b5fd" stroke-width="3" stroke-dasharray="12 8"/>
+    <rect x="386" y="78" width="28" height="320" rx="14" fill="url(#pillar1543)"/>
+    <rect x="175" y="205" width="450" height="52" rx="16" fill="rgba(165,180,252,0.22)" stroke="#a5b4fc" stroke-width="2.5"/>
+    <rect x="215" y="278" width="370" height="52" rx="16" fill="rgba(124,184,232,0.20)" stroke="#7cb8e8" stroke-width="2.5"/>
+    <rect x="255" y="351" width="290" height="52" rx="16" fill="rgba(148,163,184,0.18)" stroke="#94a3b8" stroke-width="2.5"/>
+  </g>
+</svg>

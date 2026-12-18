@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8dd"/>
+      <stop offset="16%" stop-color="#f5ce74"/>
+      <stop offset="36%" stop-color="#5d76b8"/>
+      <stop offset="62%" stop-color="#1b2956"/>
+      <stop offset="85%" stop-color="#0d1530"/>
+      <stop offset="100%" stop-color="#060a18"/>
+    </linearGradient>
+    <radialGradient id="topRadiance" cx="50%" cy="6%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#fae09b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fae09b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veil1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="veil2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fae09b" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7cb8e8" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="veil3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7cb8e8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3b5399" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="veil4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6b74c9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#192347" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="centerStream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#f8d885" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7cb8e8" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgSky)"/>
+  <rect width="1280" height="720" fill="url(#topRadiance)"/>
+
+  <!-- Soft central beam filtering down through 5 veils -->
+  <polygon points="560,0 720,0 820,720 460,720" fill="url(#centerStream)" opacity="0.55" filter="url(#glow)"/>
+
+  <!-- 5 Translucent Cosmic Veils (AK, Atzilut, Beriah, Yetzirah, Asiyah) -->
+  <path d="M 0 135 Q 320 175 640 140 T 1280 135 L 1280 265 Q 960 295 640 265 T 0 265 Z" fill="url(#veil1)" stroke="#fff4cc" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M 0 250 Q 320 290 640 255 T 1280 250 L 1280 385 Q 960 415 640 385 T 0 385 Z" fill="url(#veil2)" stroke="#fae09b" stroke-opacity="0.38" stroke-width="1.8"/>
+  <path d="M 0 370 Q 320 410 640 375 T 1280 370 L 1280 505 Q 960 535 640 505 T 0 505 Z" fill="url(#veil3)" stroke="#92c5f0" stroke-opacity="0.35" stroke-width="1.6"/>
+  <path d="M 0 490 Q 320 530 640 495 T 1280 490 L 1280 620 Q 960 650 640 620 T 0 620 Z" fill="url(#veil4)" stroke="#8b95e0" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Sacred geometric rings gently marking the 5 filtered layers -->
+  <circle cx="640" cy="95" r="46" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="640" cy="215" r="58" fill="none" stroke="#fae09b" stroke-opacity="0.5" stroke-width="1.8"/>
+  <circle cx="640" cy="340" r="68" fill="none" stroke="#9ecbf2" stroke-opacity="0.42" stroke-width="1.6"/>
+  <circle cx="640" cy="465" r="76" fill="none" stroke="#8f9ce3" stroke-opacity="0.36" stroke-width="1.5"/>
+  <circle cx="640" cy="595" r="82" fill="none" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="8 8"/>
+
+  <!-- Starry cosmos in the lower realm -->
+  <g fill="#fff5d4" opacity="0.75">
+    <circle cx="145" cy="590" r="2.2"/><circle cx="290" cy="645" r="1.8"/><circle cx="420" cy="610" r="2.5"/>
+    <circle cx="870" cy="625" r="2.1"/><circle cx="1040" cy="585" r="2.4"/><circle cx="1150" cy="660" r="1.9"/>
+    <circle cx="215" cy="510" r="1.6"/><circle cx="1090" cy="495" r="1.7"/><circle cx="640" cy="660" r="3.2" filter="url(#glow)"/>
+  </g>
+</svg>

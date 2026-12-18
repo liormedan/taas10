@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="25%" r="72%">
+      <stop offset="0%" stop-color="#28356b" />
+      <stop offset="55%" stop-color="#101835" />
+      <stop offset="100%" stop-color="#060916" />
+    </radialGradient>
+    <radialGradient id="crownGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#f4c553" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="riseGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.25" />
+      <stop offset="55%" stop-color="#f4c553" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#fff6d6" stop-opacity="0.95" />
+    </linearGradient>
+    <filter id="glow5" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)" />
+  <!-- Upper Crown of Abba & Imma Ila'in -->
+  <circle cx="400" cy="115" r="140" fill="url(#crownGold)" />
+  <ellipse cx="400" cy="115" rx="190" ry="52" fill="none" stroke="#fff6d6" stroke-width="2.4" filter="url(#glow5)" />
+  <ellipse cx="400" cy="115" rx="135" ry="34" fill="rgba(255,246,214,0.16)" stroke="#fae09b" stroke-width="1.8" />
+  <!-- Ascending Twin Light Pillars (YISSUT rising) -->
+  <path d="M 295 395 Q 315 250 355 125" fill="none" stroke="url(#riseGrad)" stroke-width="16" stroke-linecap="round" filter="url(#glow5)" />
+  <path d="M 505 395 Q 485 250 445 125" fill="none" stroke="url(#riseGrad)" stroke-width="16" stroke-linecap="round" filter="url(#glow5)" />
+  <!-- Ascending Chevron Ribbons -->
+  <polyline points="355,295 400,255 445,295" fill="none" stroke="#fae09b" stroke-width="2.5" stroke-opacity="0.8" />
+  <polyline points="365,235 400,200 435,235" fill="none" stroke="#fff6d6" stroke-width="2.5" stroke-opacity="0.9" />
+  <!-- Central Radiant Star of Chochma -->
+  <polygon points="400,72 414,104 448,115 414,126 400,158 386,126 352,115 386,104" fill="#fff8de" filter="url(#glow5)" />
+  <!-- Lower Origin Ring -->
+  <ellipse cx="400" cy="395" rx="135" ry="24" fill="none" stroke="#7cb8e8" stroke-width="1.8" stroke-dasharray="6 5" stroke-opacity="0.65" />
+</svg>

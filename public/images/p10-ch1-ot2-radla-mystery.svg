@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b264f" />
+      <stop offset="48%" stop-color="#0d1430" />
+      <stop offset="100%" stop-color="#050816" />
+    </linearGradient>
+    <radialGradient id="radlaAura" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92" />
+      <stop offset="32%" stop-color="#fae09b" stop-opacity="0.52" />
+      <stop offset="70%" stop-color="#7cb8e8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#050816" stop-opacity="0" />
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <ellipse cx="400" cy="135" rx="310" ry="125" fill="url(#radlaAura)" />
+  <g fill="none" stroke="#fff6d6" stroke-opacity="0.35">
+    <ellipse cx="400" cy="135" rx="220" ry="72" stroke-width="1.4" stroke-dasharray="6 6" />
+    <ellipse cx="400" cy="135" rx="150" ry="48" stroke-width="1.8" />
+    <ellipse cx="400" cy="135" rx="85" ry="26" stroke-width="2.2" filter="url(#soft)" />
+  </g>
+  <line x1="90" y1="252" x2="710" y2="252" stroke="#fae09b" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="8 6" />
+  <g stroke="#fff6d6" stroke-opacity="0.45" stroke-width="1.8">
+    <line x1="250" y1="190" x2="250" y2="375" />
+    <line x1="325" y1="175" x2="325" y2="395" />
+    <line x1="400" y1="168" x2="400" y2="410" stroke-width="2.6" />
+    <line x1="475" y1="175" x2="475" y2="395" />
+    <line x1="550" y1="190" x2="550" y2="375" />
+  </g>
+  <g fill="none" stroke="#7cb8e8" stroke-opacity="0.4" stroke-width="1.4">
+    <path d="M180 340 Q400 280 620 340" />
+    <path d="M220 385 Q400 335 580 385" />
+  </g>
+  <g fill="#fff8dc" opacity="0.75">
+    <circle cx="130" cy="85" r="2" /><circle cx="670" cy="95" r="2" />
+    <circle cx="170" cy="210" r="1.5" /><circle cx="635" cy="205" r="1.5" />
+  </g>
+</svg>

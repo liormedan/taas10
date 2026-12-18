@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg-c2o2" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#19234d"/>
+      <stop offset="55%" stop-color="#0d1430"/>
+      <stop offset="100%" stop-color="#060916"/>
+    </radialGradient>
+    <radialGradient id="goldOrb-c2o2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9e2" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f4c553" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueOrb-c2o2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#60a5fa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine-c2o2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fffbeb" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamDown-c2o2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#7cb8e8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow-c2o2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-c2o2)"/>
+  <!-- subtle starfield -->
+  <g fill="#fff8dc" opacity="0.45">
+    <circle cx="72" cy="58" r="1.4"/><circle cx="164" cy="92" r="1.1"/><circle cx="248" cy="44" r="1.6"/>
+    <circle cx="560" cy="52" r="1.3"/><circle cx="676" cy="84" r="1.5"/><circle cx="742" cy="144" r="1.2"/>
+    <circle cx="96" cy="368" r="1.3"/><circle cx="192" cy="404" r="1.1"/><circle cx="640" cy="382" r="1.5"/>
+    <circle cx="724" cy="326" r="1.2"/><circle cx="44" cy="224" r="1.1"/><circle cx="758" cy="238" r="1.4"/>
+  </g>
+  
+      <!-- Upper two luminous vessels (GEI) -->
+      <circle cx="340" cy="135" r="56" fill="url(#goldOrb-c2o2)" opacity="0.75"/>
+      <circle cx="340" cy="135" r="36" fill="none" stroke="#fff6d6" stroke-width="2.4" filter="url(#glow-c2o2)"/>
+      <circle cx="460" cy="135" r="56" fill="url(#goldOrb-c2o2)" opacity="0.75"/>
+      <circle cx="460" cy="135" r="36" fill="none" stroke="#fde68a" stroke-width="2.4" filter="url(#glow-c2o2)"/>
+      <!-- Splitting boundary -->
+      <line x1="120" y1="225" x2="680" y2="225" stroke="url(#goldLine-c2o2)" stroke-width="3.5" stroke-dasharray="10 6" filter="url(#glow-c2o2)"/>
+      <!-- Lower three dormant vessels (ACHAP) -->
+      <circle cx="280" cy="320" r="34" fill="rgba(124,184,232,0.14)" stroke="#7cb8e8" stroke-width="2" stroke-dasharray="5 4"/>
+      <circle cx="400" cy="320" r="34" fill="rgba(124,184,232,0.14)" stroke="#7cb8e8" stroke-width="2" stroke-dasharray="5 4"/>
+      <circle cx="520" cy="320" r="34" fill="rgba(124,184,232,0.14)" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+    
+</svg>

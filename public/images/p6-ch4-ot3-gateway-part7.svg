@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg-c4o3" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#19234d"/>
+      <stop offset="55%" stop-color="#0d1430"/>
+      <stop offset="100%" stop-color="#060916"/>
+    </radialGradient>
+    <radialGradient id="goldOrb-c4o3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9e2" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f4c553" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueOrb-c4o3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#60a5fa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine-c4o3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fffbeb" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamDown-c4o3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#7cb8e8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow-c4o3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-c4o3)"/>
+  <!-- subtle starfield -->
+  <g fill="#fff8dc" opacity="0.45">
+    <circle cx="72" cy="58" r="1.4"/><circle cx="164" cy="92" r="1.1"/><circle cx="248" cy="44" r="1.6"/>
+    <circle cx="560" cy="52" r="1.3"/><circle cx="676" cy="84" r="1.5"/><circle cx="742" cy="144" r="1.2"/>
+    <circle cx="96" cy="368" r="1.3"/><circle cx="192" cy="404" r="1.1"/><circle cx="640" cy="382" r="1.5"/>
+    <circle cx="724" cy="326" r="1.2"/><circle cx="44" cy="224" r="1.1"/><circle cx="758" cy="238" r="1.4"/>
+  </g>
+  
+      <!-- Monumental golden celestial portal archway opening toward Part 7 -->
+      <circle cx="400" cy="225" r="185" fill="url(#goldOrb-c4o3)" opacity="0.38"/>
+      <path d="M 255 390 L 255 215 A 145 145 0 0 1 545 215 L 545 390" fill="none" stroke="#fde68a" stroke-width="4" filter="url(#glow-c4o3)"/>
+      <path d="M 285 390 L 285 218 A 115 115 0 0 1 515 218 L 515 390" fill="none" stroke="#7cb8e8" stroke-width="2" opacity="0.8"/>
+      <!-- Radiating rays through the open arch -->
+      <polygon points="400,145 530,390 270,390" fill="url(#beamDown-c4o3)" opacity="0.65"/>
+      <circle cx="400" cy="180" r="30" fill="#fffbeb" opacity="0.92" filter="url(#glow-c4o3)"/>
+      <line x1="140" y1="390" x2="660" y2="390" stroke="url(#goldLine-c4o3)" stroke-width="3"/>
+    
+</svg>

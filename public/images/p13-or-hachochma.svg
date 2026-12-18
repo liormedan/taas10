@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg8" cx="50%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#282b56" />
+      <stop offset="55%" stop-color="#0e142c" />
+      <stop offset="100%" stop-color="#050814" />
+    </radialGradient>
+    <linearGradient id="beamChochma" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#fde68a" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.1" />
+    </linearGradient>
+    <radialGradient id="sunTop" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#fde68a" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg8)" />
+  <polygon points="360,72 440,72 520,270 280,270" fill="url(#beamChochma)" />
+  <circle cx="400" cy="82" r="76" fill="url(#sunTop)" />
+  <circle cx="400" cy="82" r="28" fill="#ffffff" />
+  <line x1="140" y1="274" x2="660" y2="274" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="10 6" opacity="0.85" />
+  <g fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.65">
+    <path d="M 270 330 Q 400 385 530 330" />
+    <path d="M 310 310 Q 400 355 490 310" />
+  </g>
+  <g stroke="#fde68a" stroke-width="1.2" opacity="0.35">
+    <line x1="400" y1="82" x2="210" y2="250" />
+    <line x1="400" y1="82" x2="590" y2="250" />
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg133" cx="50%" cy="18%" r="78%">
+      <stop offset="0%" stop-color="#383424" />
+      <stop offset="48%" stop-color="#111d42" />
+      <stop offset="100%" stop-color="#040713" />
+    </radialGradient>
+    <filter id="glow133">
+      <feGaussianBlur stdDeviation="7" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg133)" />
+  <g filter="url(#glow133)">
+    <path d="M 275 88 Q 400 22 525 88 Q 400 154 275 88 Z" fill="rgba(255,248,220,0.22)" stroke="#fff6d6" stroke-width="3" />
+    <circle cx="400" cy="88" r="24" fill="#fff8dc" />
+    <g stroke="#fae09b" stroke-width="2" opacity="0.75">
+      <line x1="400" y1="112" x2="120" y2="345" />
+      <line x1="400" y1="112" x2="235" y2="365" />
+      <line x1="400" y1="112" x2="345" y2="340" />
+      <line x1="400" y1="112" x2="455" y2="340" />
+      <line x1="400" y1="112" x2="565" y2="365" />
+      <line x1="400" y1="112" x2="680" y2="345" />
+    </g>
+    <circle cx="120" cy="345" r="18" fill="rgba(124,184,232,0.32)" stroke="#bae6fd" stroke-width="2.5" />
+    <circle cx="235" cy="365" r="20" fill="rgba(250,224,155,0.3)" stroke="#fae09b" stroke-width="2.5" />
+    <circle cx="345" cy="340" r="19" fill="rgba(186,230,253,0.32)" stroke="#e0f2fe" stroke-width="2.5" />
+    <circle cx="455" cy="340" r="19" fill="rgba(186,230,253,0.32)" stroke="#e0f2fe" stroke-width="2.5" />
+    <circle cx="565" cy="365" r="20" fill="rgba(250,224,155,0.3)" stroke="#fae09b" stroke-width="2.5" />
+    <circle cx="680" cy="345" r="18" fill="rgba(124,184,232,0.32)" stroke="#bae6fd" stroke-width="2.5" />
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1612" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d1f"/>
+      <stop offset="50%" stop-color="#17244a"/>
+      <stop offset="100%" stop-color="#3c2f17"/>
+    </linearGradient>
+    <filter id="glow1612"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1612)"/>
+  <!-- Balance sacred geometry -->
+  <g filter="url(#glow1612)">
+    <line x1="400" y1="88" x2="400" y2="365" stroke="#cbd5e1" stroke-width="3"/>
+    <polygon points="400,340 362,390 438,390" fill="rgba(250,224,155,0.28)" stroke="#fae09b" stroke-width="2.5"/>
+    <line x1="175" y1="175" x2="625" y2="175" stroke="#fae09b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Left shadow sphere -->
+    <line x1="210" y1="175" x2="210" y2="255" stroke="#94a3b8" stroke-width="2"/>
+    <circle cx="210" cy="285" r="56" fill="rgba(30,41,59,0.8)" stroke="#94a3b8" stroke-width="3"/>
+    <!-- Right golden light sphere -->
+    <line x1="590" y1="175" x2="590" y2="255" stroke="#fae09b" stroke-width="2"/>
+    <circle cx="590" cy="285" r="56" fill="rgba(250,224,155,0.34)" stroke="#fff6d6" stroke-width="3"/>
+    <!-- Center choice star -->
+    <circle cx="400" cy="115" r="34" fill="rgba(124,184,232,0.3)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="400" cy="115" r="14" fill="#fff8de"/>
+  </g>
+</svg>

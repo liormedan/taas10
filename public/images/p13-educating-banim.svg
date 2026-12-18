@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg11" cx="50%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#1e2d56" />
+      <stop offset="55%" stop-color="#0d1530" />
+      <stop offset="100%" stop-color="#050814" />
+    </radialGradient>
+    <linearGradient id="canopyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+    <linearGradient id="step1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="step2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="step3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg11)" />
+  <path d="M 100 105 Q 400 22 700 105" fill="none" stroke="url(#canopyGrad)" stroke-width="4" />
+  <path d="M 140 125 Q 400 54 660 125" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.65" />
+  <rect x="520" y="275" width="130" height="115" rx="18" fill="url(#step1)" stroke="#7dd3fc" stroke-width="2.2" />
+  <rect x="335" y="215" width="130" height="175" rx="18" fill="url(#step2)" stroke="#a5b4fc" stroke-width="2.2" />
+  <rect x="150" y="148" width="130" height="242" rx="18" fill="url(#step3)" stroke="#fde68a" stroke-width="2.6" />
+  <circle cx="585" cy="245" r="14" fill="#bae6fd" />
+  <circle cx="400" cy="185" r="18" fill="#c7d2fe" />
+  <circle cx="215" cy="118" r="24" fill="#fef3c7" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#1d2855" />
+      <stop offset="60%" stop-color="#0c122b" />
+      <stop offset="100%" stop-color="#050816" />
+    </radialGradient>
+    <radialGradient id="goldCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8dc" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#f5c96b" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#f5c96b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blueCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#60a5fa" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <circle cx="400" cy="96" r="56" fill="url(#goldCore)" />
+  <circle cx="400" cy="96" r="24" fill="#fff8dc" />
+  <path d="M400 120 C400 185 540 165 540 265" fill="none" stroke="#fae09b" stroke-width="3.2" />
+  <path d="M400 120 C400 185 260 165 260 265" fill="none" stroke="#7cb8e8" stroke-width="3.2" />
+  <circle cx="540" cy="285" r="112" fill="url(#goldCore)" />
+  <circle cx="540" cy="285" r="68" fill="none" stroke="#fae09b" stroke-width="2.4" />
+  <circle cx="540" cy="285" r="42" fill="none" stroke="#fff6d6" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="260" cy="285" r="112" fill="url(#blueCore)" />
+  <circle cx="260" cy="285" r="68" fill="none" stroke="#7cb8e8" stroke-width="2.4" />
+  <circle cx="260" cy="285" r="42" fill="none" stroke="#bae6fd" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="330" y1="285" x2="470" y2="285" stroke="#fae09b" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 5" />
+</svg>

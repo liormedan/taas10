@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg1522" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#2c2a54"/>
+      <stop offset="55%" stop-color="#101a38"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <filter id="glow1522">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1522)"/>
+  <g filter="url(#glow1522)">
+    <polygon points="400,72 548,150 548,300 400,378 252,300 252,150" fill="rgba(250,224,155,0.10)" stroke="#fae09b" stroke-width="2.5"/>
+    <polygon points="400,118 508,175 508,275 400,332 292,275 292,175" fill="rgba(124,184,232,0.12)" stroke="#7cb8e8" stroke-width="2"/>
+    <circle cx="400" cy="225" r="44" fill="rgba(255,248,220,0.45)" stroke="#fff6d6" stroke-width="3"/>
+    <circle cx="400" cy="72" r="24" fill="rgba(250,224,155,0.4)" stroke="#fae09b" stroke-width="2.5"/>
+    <circle cx="548" cy="150" r="24" fill="rgba(250,224,155,0.4)" stroke="#fae09b" stroke-width="2.5"/>
+    <circle cx="548" cy="300" r="24" fill="rgba(124,184,232,0.4)" stroke="#7cb8e8" stroke-width="2.5"/>
+    <circle cx="400" cy="378" r="26" fill="rgba(255,248,220,0.45)" stroke="#fff6d6" stroke-width="2.8"/>
+    <circle cx="252" cy="300" r="24" fill="rgba(124,184,232,0.4)" stroke="#7cb8e8" stroke-width="2.5"/>
+    <circle cx="252" cy="150" r="24" fill="rgba(165,180,252,0.4)" stroke="#a5b4fc" stroke-width="2.5"/>
+  </g>
+</svg>

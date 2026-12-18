@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1613" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121b38"/>
+      <stop offset="55%" stop-color="#090e20"/>
+      <stop offset="100%" stop-color="#03050c"/>
+    </linearGradient>
+    <filter id="glow1613"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1613)"/>
+  <!-- Layered veils of concealment -->
+  <path d="M0,120 Q400,170 800,120 L800,450 L0,450 Z" fill="rgba(15,23,42,0.55)"/>
+  <path d="M0,210 Q400,260 800,210 L800,450 L0,450 Z" fill="rgba(10,16,32,0.68)"/>
+  <path d="M0,300 Q400,340 800,300 L800,450 L0,450 Z" fill="rgba(5,9,20,0.82)"/>
+  <!-- Radiant sparks glowing inside darkness -->
+  <g filter="url(#glow1613)">
+    <circle cx="195" cy="275" r="14" fill="#fae09b"/>
+    <circle cx="315" cy="340" r="11" fill="#7cb8e8"/>
+    <circle cx="400" cy="240" r="24" fill="#fff8de"/>
+    <circle cx="495" cy="335" r="13" fill="#fae09b"/>
+    <circle cx="610" cy="268" r="15" fill="#a5b4fc"/>
+    <line x1="400" y1="60" x2="400" y2="240" stroke="#fae09b" stroke-width="3" opacity="0.65"/>
+  </g>
+</svg>

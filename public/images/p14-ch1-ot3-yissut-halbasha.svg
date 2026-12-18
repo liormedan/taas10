@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#202a58" />
+      <stop offset="60%" stop-color="#0e152e" />
+      <stop offset="100%" stop-color="#070a17" />
+    </radialGradient>
+    <linearGradient id="pillarLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#f4c553" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.45" />
+    </linearGradient>
+    <filter id="glow3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)" />
+  <!-- Central Vertical Light Column -->
+  <rect x="345" y="25" width="110" height="400" rx="55" fill="url(#pillarLight)" opacity="0.32" filter="url(#glow3)" />
+  <!-- Three Tiered Veils (Halbasha) -->
+  <!-- Top: Concealed Light -->
+  <ellipse cx="400" cy="95" rx="130" ry="38" fill="rgba(255,246,214,0.16)" stroke="#fff6d6" stroke-width="2" />
+  <!-- Horizontal Celestial Boundary 1 (Chazeh) -->
+  <line x1="140" y1="155" x2="660" y2="155" stroke="#fae09b" stroke-width="1.6" stroke-dasharray="7 6" stroke-opacity="0.7" />
+  <!-- Middle: YISSUT Lamp-shade Veil -->
+  <path d="M 270 155 L 220 290 L 580 290 L 530 155 Z" fill="rgba(244,197,83,0.18)" stroke="#f4c553" stroke-width="2.4" filter="url(#glow3)" />
+  <ellipse cx="400" cy="222" rx="108" ry="36" fill="rgba(255,246,214,0.14)" stroke="#fae09b" stroke-width="1.8" />
+  <circle cx="400" cy="222" r="18" fill="#fff6d6" fill-opacity="0.9" filter="url(#glow3)" />
+  <!-- Horizontal Celestial Boundary 2 (Tabur) -->
+  <line x1="140" y1="290" x2="660" y2="290" stroke="#7cb8e8" stroke-width="1.6" stroke-dasharray="7 6" stroke-opacity="0.7" />
+  <!-- Bottom: Softened Radiance into ZA -->
+  <path d="M 250 290 L 180 420 L 620 420 L 550 290 Z" fill="rgba(96,165,250,0.14)" />
+  <circle cx="400" cy="362" r="38" fill="rgba(147,197,253,0.22)" stroke="#93c5fd" stroke-width="2.2" />
+  <!-- Sacred Side Accents -->
+  <circle cx="140" cy="155" r="4" fill="#fae09b" /><circle cx="660" cy="155" r="4" fill="#fae09b" />
+  <circle cx="140" cy="290" r="4" fill="#7cb8e8" /><circle cx="660" cy="290" r="4" fill="#7cb8e8" />
+</svg>

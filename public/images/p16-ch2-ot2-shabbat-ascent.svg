@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1622" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#090f24"/>
+      <stop offset="55%" stop-color="#1e2a5c"/>
+      <stop offset="100%" stop-color="#574118"/>
+    </linearGradient>
+    <filter id="glow1622"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1622)"/>
+  <!-- Three luminous worlds rising in Shabbat aura -->
+  <g filter="url(#glow1622)">
+    <ellipse cx="400" cy="95" rx="240" ry="44" fill="rgba(255,248,220,0.28)" stroke="#fff6d6" stroke-width="3"/>
+    <ellipse cx="400" cy="195" rx="215" ry="40" fill="rgba(165,180,252,0.24)" stroke="#a5b4fc" stroke-width="2.6"/>
+    <ellipse cx="400" cy="295" rx="190" ry="36" fill="rgba(124,184,232,0.22)" stroke="#7cb8e8" stroke-width="2.4"/>
+    <ellipse cx="400" cy="382" rx="160" ry="26" fill="rgba(250,224,155,0.16)" stroke="#fae09b" stroke-width="2" stroke-dasharray="8 6"/>
+    <!-- Upward golden light pillars -->
+    <line x1="290" y1="365" x2="290" y2="95" stroke="#fae09b" stroke-width="3" opacity="0.7"/>
+    <line x1="400" y1="365" x2="400" y2="75" stroke="#fff8de" stroke-width="5" opacity="0.9"/>
+    <line x1="510" y1="365" x2="510" y2="95" stroke="#fae09b" stroke-width="3" opacity="0.7"/>
+  </g>
+</svg>

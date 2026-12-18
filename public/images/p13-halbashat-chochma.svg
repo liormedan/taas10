@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg9" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#192c54" />
+      <stop offset="55%" stop-color="#0b1530" />
+      <stop offset="100%" stop-color="#050915" />
+    </radialGradient>
+    <radialGradient id="outerCloak" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.55" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="innerGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#fde68a" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg9)" />
+  <circle cx="400" cy="225" r="188" fill="url(#outerCloak)" />
+  <circle cx="400" cy="225" r="138" fill="none" stroke="#7dd3fc" stroke-width="3" opacity="0.85" />
+  <circle cx="400" cy="225" r="106" fill="none" stroke="#bae6fd" stroke-width="1.6" stroke-dasharray="8 6" opacity="0.7" />
+  <circle cx="400" cy="225" r="78" fill="url(#innerGold)" />
+  <circle cx="400" cy="225" r="46" fill="none" stroke="#fef3c7" stroke-width="2.2" />
+  <circle cx="400" cy="225" r="24" fill="#fffbeb" />
+  <g fill="none" stroke="#bae6fd" stroke-width="1.5" opacity="0.5">
+    <ellipse cx="400" cy="225" rx="165" ry="72" transform="rotate(25 400 225)" />
+    <ellipse cx="400" cy="225" rx="165" ry="72" transform="rotate(-25 400 225)" />
+  </g>
+  <g fill="#fef3c7" opacity="0.75">
+    <circle cx="145" cy="115" r="2" />
+    <circle cx="655" cy="120" r="2" />
+    <circle cx="160" cy="345" r="1.8" />
+    <circle cx="645" cy="340" r="1.8" />
+  </g>
+</svg>

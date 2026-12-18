@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1631" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c2452"/>
+      <stop offset="50%" stop-color="#111a3a"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <filter id="glow1631"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1631)"/>
+  <g filter="url(#glow1631)">
+    <!-- Central rising beam -->
+    <rect x="386" y="45" width="28" height="350" rx="14" fill="rgba(250,224,155,0.28)" stroke="#fae09b" stroke-width="2"/>
+    <!-- Sparks curving inward and upward -->
+    <path d="M130,360 Q280,310 400,190" fill="none" stroke="#fae09b" stroke-width="2.2" opacity="0.75"/>
+    <path d="M220,390 Q320,320 400,220" fill="none" stroke="#7cb8e8" stroke-width="2.2" opacity="0.75"/>
+    <path d="M670,360 Q520,310 400,190" fill="none" stroke="#fae09b" stroke-width="2.2" opacity="0.75"/>
+    <path d="M580,390 Q480,320 400,220" fill="none" stroke="#a5b4fc" stroke-width="2.2" opacity="0.75"/>
+    <circle cx="130" cy="360" r="12" fill="#fae09b"/>
+    <circle cx="220" cy="390" r="10" fill="#7cb8e8"/>
+    <circle cx="670" cy="360" r="12" fill="#fae09b"/>
+    <circle cx="580" cy="390" r="10" fill="#a5b4fc"/>
+    <circle cx="400" cy="185" r="36" fill="rgba(124,184,232,0.34)" stroke="#fff6d6" stroke-width="3"/>
+    <circle cx="400" cy="82" r="26" fill="#fff8de"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg12" cx="50%" cy="48%" r="75%">
+      <stop offset="0%" stop-color="#213569"/>
+      <stop offset="58%" stop-color="#0d152a"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </radialGradient>
+    <linearGradient id="arch12" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#ca8a04" stop-opacity="0.4"/>
+    </linearGradient>
+    <filter id="g12"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg12)"/>
+  <!-- Golden Sacred Gateway Arch -->
+  <path d="M 245 410 L 245 215 A 155 155 0 0 1 555 215 L 555 410" fill="rgba(255,246,214,0.08)" stroke="url(#arch12)" stroke-width="6" filter="url(#g12)"/>
+  <path d="M 272 410 L 272 215 A 128 128 0 0 1 528 215 L 528 410" fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.7"/>
+  <!-- Twin luminous stars beyond the gateway (Abba & Ima — Part 13) -->
+  <circle cx="462" cy="215" r="34" fill="rgba(253,230,138,0.28)" stroke="#fde68a" stroke-width="2.4" filter="url(#g12)"/>
+  <circle cx="462" cy="215" r="14" fill="#fffbeb" filter="url(#g12)"/>
+  <circle cx="338" cy="215" r="34" fill="rgba(147,197,253,0.28)" stroke="#93c5fd" stroke-width="2.4" filter="url(#g12)"/>
+  <circle cx="338" cy="215" r="14" fill="#e0f2fe" filter="url(#g12)"/>
+  <!-- Unifying ray & golden path -->
+  <line x1="352" y1="215" x2="448" y2="215" stroke="#ffffff" stroke-width="2.5" filter="url(#g12)"/>
+  <path d="M 330 410 L 380 285 L 420 285 L 470 410 Z" fill="rgba(253,230,138,0.14)"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1523" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c2f16"/>
+      <stop offset="50%" stop-color="#132145"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <filter id="glow1523">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1523)"/>
+  <g filter="url(#glow1523)">
+    <!-- Right side: VAK (6 blue arcs) -->
+    <rect x="465" y="165" width="245" height="210" rx="26" fill="rgba(124,184,232,0.18)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="587" cy="270" r="64" fill="none" stroke="#93c5fd" stroke-width="2.5"/>
+    <circle cx="587" cy="270" r="36" fill="rgba(124,184,232,0.32)"/>
+    <!-- Left side: GAR crown + illuminated VAK -->
+    <rect x="90" y="65" width="245" height="86" rx="22" fill="rgba(255,248,220,0.34)" stroke="#fff6d6" stroke-width="3.2"/>
+    <rect x="90" y="165" width="245" height="210" rx="26" fill="rgba(250,224,155,0.22)" stroke="#fae09b" stroke-width="3"/>
+    <circle cx="212" cy="270" r="64" fill="none" stroke="#fae09b" stroke-width="2.5"/>
+    <circle cx="212" cy="270" r="38" fill="rgba(255,248,220,0.55)"/>
+    <line x1="445" y1="270" x2="355" y2="270" stroke="#fae09b" stroke-width="4" stroke-dasharray="10 6"/>
+  </g>
+</svg>

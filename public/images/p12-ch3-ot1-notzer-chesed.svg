@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg7" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#20305e"/>
+      <stop offset="58%" stop-color="#0d152a"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </radialGradient>
+    <radialGradient id="vault" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#fde68a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g7"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg7)"/>
+  <!-- Expanding concentric ripples (LaAlafim) -->
+  <circle cx="400" cy="225" r="215" fill="none" stroke="#fde68a" stroke-width="1" opacity="0.22"/>
+  <circle cx="400" cy="225" r="175" fill="none" stroke="#fde68a" stroke-width="1.4" opacity="0.34"/>
+  <circle cx="400" cy="225" r="135" fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-dasharray="10 6" opacity="0.55"/>
+  <circle cx="400" cy="225" r="96" fill="url(#vault)"/>
+  <!-- Golden treasury hexagon -->
+  <polygon points="400,145 469,185 469,265 400,305 331,265 331,185" fill="rgba(253,230,138,0.16)" stroke="#fff6d6" stroke-width="2.8" filter="url(#g7)"/>
+  <!-- Preserved sparks of light inside -->
+  <g fill="#fffbeb" filter="url(#g7)">
+    <circle cx="400" cy="225" r="14"/>
+    <circle cx="372" cy="202" r="5"/><circle cx="428" cy="202" r="5"/>
+    <circle cx="372" cy="248" r="5"/><circle cx="428" cy="248" r="5"/>
+    <circle cx="400" cy="182" r="4.5"/><circle cx="400" cy="268" r="4.5"/>
+  </g>
+</svg>

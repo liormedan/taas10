@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg7" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#17385c" />
+      <stop offset="55%" stop-color="#0b1a36" />
+      <stop offset="100%" stop-color="#050a18" />
+    </radialGradient>
+    <radialGradient id="aviraGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg7)" />
+  <circle cx="400" cy="210" r="190" fill="url(#aviraGlow)" />
+  <g fill="none" stroke="#bae6fd" stroke-linecap="round">
+    <path d="M 80 185 Q 240 120 400 185 T 720 185" stroke-width="2.4" opacity="0.7" />
+    <path d="M 60 230 Q 230 165 400 230 T 740 230" stroke-width="3" opacity="0.85" />
+    <path d="M 80 275 Q 240 210 400 275 T 720 275" stroke-width="2.2" opacity="0.6" />
+  </g>
+  <g fill="none" stroke="#7dd3fc">
+    <circle cx="400" cy="210" r="62" stroke-width="2.2" opacity="0.9" />
+    <circle cx="400" cy="210" r="118" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.65" />
+    <circle cx="400" cy="210" r="175" stroke-width="1.2" opacity="0.4" />
+  </g>
+  <circle cx="400" cy="210" r="22" fill="#f0f9ff" />
+  <g fill="#bae6fd" opacity="0.75">
+    <circle cx="155" cy="110" r="2" />
+    <circle cx="650" cy="105" r="2.2" />
+    <circle cx="215" cy="355" r="1.8" />
+    <circle cx="595" cy="360" r="2" />
+  </g>
+</svg>

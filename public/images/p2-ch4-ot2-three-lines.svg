@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg242" cx="50%" cy="50%" r="68%"><stop offset="0%" stop-color="#1e2b54"/><stop offset="70%" stop-color="#090f22"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <filter id="g242"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg242)"/>
+  <rect x="250" y="130" width="180" height="460" rx="36" fill="rgba(111,178,247,0.18)" stroke="#6fb2f7" stroke-width="4" filter="url(#g242)"/>
+  <rect x="550" y="85" width="180" height="550" rx="40" fill="rgba(255,248,220,0.28)" stroke="#ffffff" stroke-width="4.5" filter="url(#g242)"/>
+  <rect x="850" y="130" width="180" height="460" rx="36" fill="rgba(244,197,83,0.2)" stroke="#f4c553" stroke-width="4" filter="url(#g242)"/>
+  <g stroke="#fae09b" stroke-width="3.5" opacity="0.8">
+    <line x1="430" y1="240" x2="550" y2="240"/><line x1="730" y1="240" x2="850" y2="240"/>
+    <line x1="430" y1="480" x2="550" y2="480"/><line x1="730" y1="480" x2="850" y2="480"/>
+  </g>
+</svg>

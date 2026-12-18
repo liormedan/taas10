@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg12" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#1f2d5a" />
+      <stop offset="55%" stop-color="#0c1530" />
+      <stop offset="100%" stop-color="#050814" />
+    </radialGradient>
+    <radialGradient id="portalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="40%" stop-color="#fde68a" stop-opacity="0.55" />
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="archStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg12)" />
+  <circle cx="400" cy="235" r="170" fill="url(#portalGlow)" />
+  <path d="M 270 390 L 270 205 A 130 130 0 0 1 530 205 L 530 390" fill="rgba(255,255,255,0.05)" stroke="url(#archStroke)" stroke-width="5" />
+  <path d="M 305 390 L 305 212 A 95 95 0 0 1 495 212 L 495 390" fill="none" stroke="#93c5fd" stroke-width="2" stroke-dasharray="8 6" opacity="0.8" />
+  <circle cx="400" cy="210" r="32" fill="#fffbeb" opacity="0.92" />
+  <g stroke="#fde68a" stroke-width="1.4" opacity="0.45">
+    <line x1="400" y1="210" x2="120" y2="120" />
+    <line x1="400" y1="210" x2="680" y2="120" />
+    <line x1="400" y1="210" x2="105" y2="295" />
+    <line x1="400" y1="210" x2="695" y2="295" />
+  </g>
+  <line x1="90" y1="390" x2="710" y2="390" stroke="#7dd3fc" stroke-width="2" opacity="0.6" />
+</svg>

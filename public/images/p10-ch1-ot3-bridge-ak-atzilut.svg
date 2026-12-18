@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080e24" />
+      <stop offset="50%" stop-color="#141f45" />
+      <stop offset="100%" stop-color="#070c1e" />
+    </linearGradient>
+    <radialGradient id="akOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8dc" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#fae09b" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#fae09b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="atzOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bridgeGrad" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#fff8dc" />
+      <stop offset="50%" stop-color="#fae09b" />
+      <stop offset="100%" stop-color="#7cb8e8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <circle cx="630" cy="225" r="135" fill="url(#akOrb)" />
+  <circle cx="170" cy="225" r="135" fill="url(#atzOrb)" />
+  <circle cx="630" cy="225" r="78" fill="none" stroke="#fff6d6" stroke-width="2" />
+  <circle cx="630" cy="225" r="50" fill="none" stroke="#fae09b" stroke-width="1.4" stroke-dasharray="4 4" />
+  <circle cx="170" cy="225" r="78" fill="none" stroke="#7cb8e8" stroke-width="2" />
+  <circle cx="170" cy="225" r="50" fill="none" stroke="#a5b4fc" stroke-width="1.4" stroke-dasharray="4 4" />
+  <path d="M555 200 Q400 105 245 200" fill="none" stroke="url(#bridgeGrad)" stroke-width="5" />
+  <path d="M555 225 Q400 150 245 225" fill="none" stroke="url(#bridgeGrad)" stroke-width="2.5" stroke-opacity="0.7" />
+  <path d="M555 250 Q400 325 245 250" fill="none" stroke="url(#bridgeGrad)" stroke-width="2.2" stroke-dasharray="6 5" />
+  <circle cx="400" cy="188" r="32" fill="rgba(255, 248, 220, 0.2)" stroke="#fae09b" stroke-width="2.4" />
+  <circle cx="400" cy="188" r="14" fill="#fff8dc" />
+  <g fill="#fff8dc" opacity="0.65">
+    <circle cx="315" cy="95" r="2" /><circle cx="485" cy="95" r="2" />
+    <circle cx="400" cy="340" r="2.2" /><circle cx="290" cy="360" r="1.6" /><circle cx="510" cy="360" r="1.6" />
+  </g>
+</svg>

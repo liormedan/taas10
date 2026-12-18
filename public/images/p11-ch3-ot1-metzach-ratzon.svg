@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg131" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#47381a" />
+      <stop offset="45%" stop-color="#17234a" />
+      <stop offset="100%" stop-color="#060a18" />
+    </linearGradient>
+    <linearGradient id="arch131" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fae09b" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#fff8dc" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#fae09b" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="glow131">
+      <feGaussianBlur stdDeviation="9" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg131)" />
+  <g filter="url(#glow131)">
+    <path d="M 80 155 Q 400 35 720 155 L 690 210 Q 400 115 110 210 Z" fill="url(#arch131)" stroke="#fff8dc" stroke-width="3" />
+    <g stroke="#fae09b" stroke-width="2.5" opacity="0.8">
+      <line x1="200" y1="185" x2="200" y2="345" />
+      <line x1="300" y1="168" x2="300" y2="345" />
+      <line x1="400" y1="160" x2="400" y2="345" />
+      <line x1="500" y1="168" x2="500" y2="345" />
+      <line x1="600" y1="185" x2="600" y2="345" />
+    </g>
+    <path d="M 90 360 Q 400 325 710 360" fill="none" stroke="#bae6fd" stroke-width="4" />
+    <path d="M 130 390 Q 400 365 670 390" fill="none" stroke="#7cb8e8" stroke-width="2.5" opacity="0.75" />
+  </g>
+</svg>

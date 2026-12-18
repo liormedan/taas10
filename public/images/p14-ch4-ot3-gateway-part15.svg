@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg12" cx="50%" cy="52%" r="68%">
+      <stop offset="0%" stop-color="#26346d" />
+      <stop offset="55%" stop-color="#101836" />
+      <stop offset="100%" stop-color="#060916" />
+    </radialGradient>
+    <radialGradient id="portalGlow" cx="50%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#f4c553" stop-opacity="0.38" />
+      <stop offset="80%" stop-color="#60a5fa" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="archStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8de" />
+      <stop offset="55%" stop-color="#f4c553" />
+      <stop offset="100%" stop-color="#7cb8e8" />
+    </linearGradient>
+    <filter id="glow12" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg12)" />
+  <!-- Radiant Portal Backdrop -->
+  <circle cx="400" cy="245" r="195" fill="url(#portalGlow)" />
+  <!-- Twin Pillars of YISSUT Framing the Gateway -->
+  <rect x="208" y="130" width="26" height="275" rx="8" fill="rgba(250,224,155,0.16)" stroke="#fae09b" stroke-width="2" />
+  <rect x="566" y="130" width="26" height="275" rx="8" fill="rgba(147,197,253,0.16)" stroke="#93c5fd" stroke-width="2" />
+  <!-- Golden Sacred Gateway Arch -->
+  <path d="M 234 405 L 234 215 A 166 166 0 0 1 566 215 L 566 405" fill="rgba(255,246,214,0.08)" stroke="url(#archStroke)" stroke-width="4" filter="url(#glow12)" />
+  <path d="M 268 405 L 268 220 A 132 132 0 0 1 532 220 L 532 405" fill="none" stroke="#fae09b" stroke-width="1.8" stroke-opacity="0.7" />
+  <!-- Horizon Floor Line -->
+  <line x1="120" y1="405" x2="680" y2="405" stroke="#fae09b" stroke-width="2.2" stroke-opacity="0.75" />
+  <!-- Twin Luminous Spheres Beyond the Gate (ZA & Nukva — Part 15) -->
+  <circle cx="448" cy="252" r="46" fill="rgba(255,246,214,0.24)" stroke="#fff6d6" stroke-width="2.5" filter="url(#glow12)" />
+  <circle cx="352" cy="252" r="46" fill="rgba(124,184,232,0.24)" stroke="#93c5fd" stroke-width="2.5" filter="url(#glow12)" />
+  <circle cx="400" cy="252" r="16" fill="#fff8de" filter="url(#glow12)" />
+  <!-- Keystone Crown Above Arch -->
+  <polygon points="400,22 414,52 444,62 414,72 400,102 386,72 356,62 386,52" fill="#fff8de" filter="url(#glow12)" />
+</svg>

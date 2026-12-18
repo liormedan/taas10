@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg942" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#352a14"/>
+      <stop offset="45%" stop-color="#142146"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <filter id="glow942">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg942)"/>
+  <g filter="url(#glow942)" fill="none">
+    <circle cx="645" cy="225" r="78" stroke="#fae09b" stroke-width="4" fill="rgba(250,224,155,0.16)"/>
+    <circle cx="482" cy="225" r="78" stroke="#a5b4fc" stroke-width="4" fill="rgba(165,180,252,0.14)"/>
+    <circle cx="318" cy="225" r="78" stroke="#7cb8e8" stroke-width="4" fill="rgba(124,184,232,0.14)"/>
+    <circle cx="155" cy="225" r="78" stroke="#94a3b8" stroke-width="4" fill="rgba(148,163,184,0.14)"/>
+    <path d="M 155 128 Q 400 35 645 128" stroke="#7cb8e8" stroke-width="5"/>
+    <path d="M 645 322 Q 400 415 155 322" stroke="#fae09b" stroke-width="5"/>
+  </g>
+</svg>

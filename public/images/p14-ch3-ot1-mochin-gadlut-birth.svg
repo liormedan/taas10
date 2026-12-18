@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg7" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#222d5f" />
+      <stop offset="60%" stop-color="#0f1733" />
+      <stop offset="100%" stop-color="#060916" />
+    </radialGradient>
+    <radialGradient id="daatCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#f4c553" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow7" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg7)" />
+  <!-- Sacred Outer Mandala -->
+  <circle cx="400" cy="225" r="195" fill="none" stroke="#fae09b" stroke-width="1.2" stroke-opacity="0.18" />
+  <circle cx="400" cy="225" r="150" fill="none" stroke="#93c5fd" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="5 5" />
+  <!-- Upper Triangle (ChaBaD - Head) -->
+  <polygon points="400,205 275,92 525,92" fill="rgba(255,246,214,0.12)" stroke="#fae09b" stroke-width="2.6" filter="url(#glow7)" />
+  <circle cx="275" cy="92" r="28" fill="rgba(165,180,252,0.28)" stroke="#c7d2fe" stroke-width="2.2" />
+  <circle cx="525" cy="92" r="28" fill="rgba(255,246,214,0.28)" stroke="#fff6d6" stroke-width="2.2" />
+  <!-- Center Daat Core -->
+  <circle cx="400" cy="205" r="68" fill="url(#daatCore)" />
+  <circle cx="400" cy="205" r="26" fill="#fff6d6" fill-opacity="0.88" stroke="#f4c553" stroke-width="2.5" filter="url(#glow7)" />
+  <!-- Lower Triangle (ChaGaT - Heart / Middot) -->
+  <polygon points="400,378 275,268 525,268" fill="rgba(124,184,232,0.14)" stroke="#7cb8e8" stroke-width="2.6" filter="url(#glow7)" />
+  <line x1="400" y1="231" x2="400" y2="350" stroke="#fae09b" stroke-width="3.5" filter="url(#glow7)" />
+  <circle cx="275" cy="268" r="28" fill="rgba(165,180,252,0.24)" stroke="#a5b4fc" stroke-width="2.2" />
+  <circle cx="525" cy="268" r="28" fill="rgba(250,224,155,0.24)" stroke="#fae09b" stroke-width="2.2" />
+  <circle cx="400" cy="378" r="30" fill="rgba(147,197,253,0.28)" stroke="#93c5fd" stroke-width="2.4" filter="url(#glow7)" />
+</svg>

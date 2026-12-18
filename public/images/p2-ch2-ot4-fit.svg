@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg224" cx="50%" cy="50%" r="68%"><stop offset="0%" stop-color="#19254c"/><stop offset="70%" stop-color="#090f22"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <filter id="g224"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg224)"/>
+  <g stroke="#fae09b" stroke-width="3" stroke-dasharray="10 8" opacity="0.7">
+    <line x1="460" y1="130" x2="820" y2="130"/><line x1="460" y1="245" x2="820" y2="245"/>
+    <line x1="460" y1="360" x2="820" y2="360"/><line x1="460" y1="475" x2="820" y2="475"/>
+    <line x1="460" y1="590" x2="820" y2="590"/>
+  </g>
+  <g filter="url(#g224)">
+    <circle cx="880" cy="130" r="38" fill="rgba(111,178,247,0.22)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="880" cy="245" r="38" fill="rgba(111,178,247,0.22)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="880" cy="360" r="38" fill="rgba(111,178,247,0.22)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="880" cy="475" r="38" fill="rgba(111,178,247,0.22)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="880" cy="590" r="38" fill="rgba(111,178,247,0.22)" stroke="#7cb8e8" stroke-width="3"/>
+    <circle cx="400" cy="130" r="42" fill="rgba(255,248,220,0.45)" stroke="#ffffff" stroke-width="3.5"/>
+    <circle cx="400" cy="245" r="38" fill="rgba(244,197,83,0.38)" stroke="#fae09b" stroke-width="3"/>
+    <circle cx="400" cy="360" r="34" fill="rgba(165,180,252,0.35)" stroke="#c7d2fe" stroke-width="3"/>
+    <circle cx="400" cy="475" r="30" fill="rgba(111,178,247,0.32)" stroke="#9ed0f7" stroke-width="2.8"/>
+    <circle cx="400" cy="590" r="26" fill="rgba(148,163,184,0.3)" stroke="#cbd5e1" stroke-width="2.5"/>
+  </g>
+</svg>

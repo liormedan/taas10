@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg3" cx="45%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#173056" />
+      <stop offset="55%" stop-color="#0c1836" />
+      <stop offset="100%" stop-color="#050a18" />
+    </radialGradient>
+    <radialGradient id="binaPool" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85" />
+      <stop offset="38%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="75%" stop-color="#6366f1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)" />
+  <circle cx="380" cy="225" r="195" fill="url(#binaPool)" />
+  <g fill="none" stroke="#7dd3fc">
+    <circle cx="380" cy="225" r="55" stroke-width="2.2" opacity="0.9" />
+    <circle cx="380" cy="225" r="95" stroke-width="1.8" opacity="0.7" />
+    <circle cx="380" cy="225" r="138" stroke-width="1.4" stroke-dasharray="8 6" opacity="0.55" />
+    <circle cx="380" cy="225" r="182" stroke-width="1.2" opacity="0.35" />
+  </g>
+  <g fill="none" stroke="#fde68a" stroke-width="1.5" opacity="0.65">
+    <ellipse cx="380" cy="225" rx="125" ry="52" transform="rotate(30 380 225)" />
+    <ellipse cx="380" cy="225" rx="125" ry="52" transform="rotate(-30 380 225)" />
+    <ellipse cx="380" cy="225" rx="125" ry="52" transform="rotate(90 380 225)" />
+  </g>
+  <circle cx="380" cy="225" r="22" fill="#fef3c7" />
+  <path d="M 650 225 Q 530 225 405 225" fill="none" stroke="#fde68a" stroke-width="3.2" stroke-dasharray="6 4" opacity="0.85" />
+  <circle cx="655" cy="225" r="14" fill="#fde68a" />
+  <g fill="#bae6fd" opacity="0.7">
+    <circle cx="120" cy="110" r="2" />
+    <circle cx="150" cy="360" r="1.8" />
+    <circle cx="670" cy="90" r="2" />
+    <circle cx="695" cy="340" r="1.6" />
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="15%" r="82%">
+      <stop offset="0%" stop-color="#1b2a52"/>
+      <stop offset="60%" stop-color="#0d1528"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="g2"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <!-- Concentrated top light -->
+  <rect x="364" y="0" width="72" height="125" fill="url(#beam)" opacity="0.88" filter="url(#g2)"/>
+  <circle cx="400" cy="125" r="32" fill="#fffbeb" opacity="0.92" filter="url(#g2)"/>
+  <!-- Fine optical-fiber light channels -->
+  <g fill="none" stroke="#fde68a" stroke-width="1.6" opacity="0.85">
+    <path d="M 400 125 C 400 205, 160 200, 160 320"/>
+    <path d="M 400 125 C 400 210, 220 205, 220 325"/>
+    <path d="M 400 125 C 400 215, 280 210, 280 330"/>
+    <path d="M 400 125 C 400 218, 340 215, 340 335"/>
+    <path d="M 400 125 L 400 340" stroke-width="2.2"/>
+    <path d="M 400 125 C 400 218, 460 215, 460 335"/>
+    <path d="M 400 125 C 400 215, 520 210, 520 330"/>
+    <path d="M 400 125 C 400 210, 580 205, 580 325"/>
+    <path d="M 400 125 C 400 205, 640 200, 640 320"/>
+  </g>
+  <!-- Delicate receiving chalices -->
+  <g stroke="#93c5fd" stroke-width="2" fill="rgba(147,197,253,0.12)">
+    <path d="M 130 330 Q 160 375 190 330 Z"/>
+    <path d="M 250 340 Q 280 385 310 340 Z"/>
+    <path d="M 370 345 Q 400 392 430 345 Z" stroke="#fde68a" fill="rgba(253,230,138,0.18)"/>
+    <path d="M 490 340 Q 520 385 550 340 Z"/>
+    <path d="M 610 330 Q 640 375 670 330 Z"/>
+  </g>
+  <g fill="#fff6d6" filter="url(#g2)">
+    <circle cx="160" cy="322" r="5"/><circle cx="280" cy="332" r="5"/>
+    <circle cx="400" cy="338" r="6"/><circle cx="520" cy="332" r="5"/><circle cx="640" cy="322" r="5"/>
+  </g>
+</svg>

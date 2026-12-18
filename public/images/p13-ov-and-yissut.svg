@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg10" cx="50%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#1e2a54" />
+      <stop offset="55%" stop-color="#0c142e" />
+      <stop offset="100%" stop-color="#050814" />
+    </radialGradient>
+    <linearGradient id="tierTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+    <linearGradient id="tierMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a5b4fc" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg10)" />
+  <rect x="170" y="64" width="460" height="86" rx="43" fill="rgba(255,246,214,0.1)" stroke="url(#tierTop)" stroke-width="3" />
+  <circle cx="315" cy="107" r="22" fill="#bae6fd" opacity="0.85" />
+  <circle cx="485" cy="107" r="22" fill="#fef3c7" opacity="0.85" />
+  <line x1="338" y1="107" x2="462" y2="107" stroke="#ffffff" stroke-width="2.5" />
+  <line x1="400" y1="150" x2="400" y2="205" stroke="#fde68a" stroke-width="3.5" />
+  <rect x="215" y="206" width="370" height="80" rx="40" fill="rgba(124,184,232,0.12)" stroke="url(#tierMid)" stroke-width="2.8" />
+  <circle cx="400" cy="246" r="20" fill="#e0f2fe" opacity="0.9" />
+  <path d="M 335 286 Q 315 328 285 352" fill="none" stroke="#7dd3fc" stroke-width="2.8" />
+  <path d="M 465 286 Q 485 328 515 352" fill="none" stroke="#fde68a" stroke-width="2.8" />
+  <circle cx="275" cy="364" r="26" fill="none" stroke="#a5b4fc" stroke-width="2.2" />
+  <circle cx="525" cy="364" r="26" fill="none" stroke="#a5b4fc" stroke-width="2.2" />
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg812" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c2414"/>
+      <stop offset="38%" stop-color="#132248"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <linearGradient id="beam812" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#fae09b" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7cb8e8" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="f812"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg812)"/>
+  <path d="M 320 90 L 480 90 L 630 410 L 170 410 Z" fill="url(#beam812)" opacity="0.48"/>
+  <g filter="url(#f812)">
+    <ellipse cx="400" cy="82" rx="150" ry="38" fill="rgba(255,248,220,0.36)" stroke="#ffffff" stroke-width="3"/>
+    <ellipse cx="400" cy="82" rx="85" ry="18" fill="rgba(255,255,255,0.65)"/>
+    <line x1="400" y1="100" x2="400" y2="355" stroke="#fff6d6" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#f812)" opacity="0.88">
+    <polygon points="235,345 290,328 308,376 245,388" fill="rgba(124,184,232,0.28)" stroke="#fae09b" stroke-width="2"/>
+    <polygon points="340,338 400,322 415,378 348,386" fill="rgba(250,224,155,0.3)" stroke="#fff6d6" stroke-width="2.2"/>
+    <polygon points="445,328 515,338 500,388 438,376" fill="rgba(165,180,252,0.28)" stroke="#fae09b" stroke-width="2"/>
+    <polygon points="535,345 585,335 595,382 542,390" fill="rgba(124,184,232,0.24)" stroke="#7cb8e8" stroke-width="1.8"/>
+  </g>
+</svg>

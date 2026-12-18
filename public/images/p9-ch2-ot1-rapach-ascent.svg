@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg921" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b2416"/>
+      <stop offset="28%" stop-color="#142144"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <filter id="glow921">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg921)"/>
+  <g opacity="0.65">
+    <rect x="80" y="340" width="640" height="62" rx="16" fill="rgba(148,163,184,0.16)" stroke="#64748b" stroke-width="2"/>
+    <rect x="110" y="254" width="580" height="62" rx="16" fill="rgba(124,184,232,0.16)" stroke="#7cb8e8" stroke-width="2"/>
+    <rect x="140" y="168" width="520" height="62" rx="16" fill="rgba(165,180,252,0.18)" stroke="#a5b4fc" stroke-width="2"/>
+    <rect x="170" y="54" width="460" height="84" rx="22" fill="rgba(250,224,155,0.24)" stroke="#fae09b" stroke-width="3"/>
+  </g>
+  <g filter="url(#glow921)">
+    <circle cx="260" cy="365" r="7" fill="#fae09b"/>
+    <circle cx="340" cy="285" r="8" fill="#fff6d6"/>
+    <circle cx="460" cy="280" r="7" fill="#fae09b"/>
+    <circle cx="310" cy="195" r="9" fill="#fff6d6"/>
+    <circle cx="490" cy="198" r="8" fill="#fae09b"/>
+    <circle cx="400" cy="96" r="24" fill="#fff6d6" opacity="0.9"/>
+    <circle cx="330" cy="96" r="10" fill="#fae09b"/>
+    <circle cx="470" cy="96" r="10" fill="#fae09b"/>
+  </g>
+</svg>

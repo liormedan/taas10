@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg222" cx="50%" cy="50%" r="68%"><stop offset="0%" stop-color="#1b2952"/><stop offset="70%" stop-color="#090f22"/><stop offset="100%" stop-color="#050814"/></radialGradient>
+    <filter id="g222"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg222)"/>
+  <circle cx="640" cy="360" r="295" fill="none" stroke="#fff6d6" stroke-width="4" opacity="0.85" filter="url(#g222)"/>
+  <circle cx="640" cy="360" r="245" fill="none" stroke="#fae09b" stroke-width="3.5" opacity="0.78"/>
+  <circle cx="640" cy="360" r="195" fill="none" stroke="#d4b36a" stroke-width="3" opacity="0.72"/>
+  <circle cx="640" cy="360" r="145" fill="none" stroke="#7cb8e8" stroke-width="2.8" opacity="0.7"/>
+  <circle cx="640" cy="360" r="95" fill="none" stroke="#6387cc" stroke-width="2.6" opacity="0.75"/>
+  <circle cx="640" cy="360" r="46" fill="rgba(244,197,83,0.45)" stroke="#fff6d6" stroke-width="3" filter="url(#g222)"/>
+</svg>

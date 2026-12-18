@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1611" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e2352"/>
+      <stop offset="45%" stop-color="#131c3d"/>
+      <stop offset="100%" stop-color="#070b1a"/>
+    </linearGradient>
+    <radialGradient id="throne1611" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#fff8dc" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#a5b4fc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#070b1a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow1611"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1611)"/>
+  <circle cx="400" cy="225" r="210" fill="url(#throne1611)"/>
+  <!-- Parsa golden horizon -->
+  <line x1="60" y1="108" x2="740" y2="108" stroke="#f59e0b" stroke-width="3" stroke-dasharray="12 8" opacity="0.85"/>
+  <!-- Throne of Glory sacred geometry -->
+  <g filter="url(#glow1611)" fill="none">
+    <rect x="210" y="150" width="380" height="215" rx="34" stroke="#a5b4fc" stroke-width="3" fill="rgba(165,180,252,0.12)"/>
+    <rect x="260" y="180" width="280" height="155" rx="24" stroke="#fae09b" stroke-width="2.5" fill="rgba(250,224,155,0.14)"/>
+    <polygon points="400,192 465,257 400,322 335,257" stroke="#fff6d6" stroke-width="2.5" fill="rgba(255,248,220,0.22)"/>
+    <circle cx="400" cy="257" r="28" fill="#fff8de" opacity="0.85"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs><radialGradient id="b542" cx="50%" cy="18%" r="72%"><stop offset="0%" stop-color="#fff8de" stop-opacity="0.5"/><stop offset="45%" stop-color="#142044"/><stop offset="100%" stop-color="#050814"/></radialGradient><filter id="g542"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1280" height="720" fill="url(#b542)"/>
+  <rect x="240" y="60" width="800" height="80" rx="40" fill="#fff6d6" opacity="0.92" filter="url(#g542)"/>
+  <g stroke="#fae09b" stroke-width="6" filter="url(#g542)">
+    <line x1="240" y1="140" x2="240" y2="415"/><line x1="440" y1="140" x2="440" y2="415"/>
+    <line x1="640" y1="140" x2="640" y2="415"/><line x1="840" y1="140" x2="840" y2="415"/><line x1="1040" y1="140" x2="1040" y2="415"/>
+  </g>
+  <g fill="rgba(244,197,83,0.24)" stroke="#fff6d6" stroke-width="4" filter="url(#g542)">
+    <circle cx="240" cy="480" r="68"/><circle cx="440" cy="480" r="68"/><circle cx="640" cy="480" r="68"/>
+    <circle cx="840" cy="480" r="68"/><circle cx="1040" cy="480" r="68"/>
+  </g>
+</svg>

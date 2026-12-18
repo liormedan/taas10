@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg10" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#222e62" />
+      <stop offset="58%" stop-color="#0f1733" />
+      <stop offset="100%" stop-color="#060916" />
+    </radialGradient>
+    <radialGradient id="diamondGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.98" />
+      <stop offset="45%" stop-color="#f4c553" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#f4c553" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow10" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg10)" />
+  <!-- Upper Sphere: Mind (ChaBaD) -->
+  <circle cx="400" cy="118" r="88" fill="rgba(255,246,214,0.1)" stroke="#fff6d6" stroke-width="2.2" />
+  <circle cx="400" cy="118" r="58" fill="none" stroke="#fae09b" stroke-width="1.4" stroke-dasharray="4 5" />
+  <!-- Lower Sphere: Heart (ChaGaT) -->
+  <circle cx="400" cy="332" r="88" fill="rgba(124,184,232,0.12)" stroke="#7cb8e8" stroke-width="2.2" />
+  <circle cx="400" cy="332" r="58" fill="none" stroke="#a5b4fc" stroke-width="1.4" stroke-dasharray="4 5" />
+  <!-- Overlapping Vesica Piscis Light -->
+  <circle cx="400" cy="225" r="115" fill="url(#diamondGlow)" />
+  <!-- Central Vertical Unifying Beam -->
+  <line x1="400" y1="50" x2="400" y2="400" stroke="#fae09b" stroke-width="4" filter="url(#glow10)" />
+  <!-- Central Glowing Diamond of Daat -->
+  <polygon points="400,156 462,225 400,294 338,225" fill="rgba(244,197,83,0.28)" stroke="#fff6d6" stroke-width="2.8" filter="url(#glow10)" />
+  <polygon points="400,185 434,225 400,265 366,225" fill="#fff8de" filter="url(#glow10)" />
+  <!-- Horizontal Balance Rays -->
+  <line x1="210" y1="225" x2="338" y2="225" stroke="#a5b4fc" stroke-width="2" stroke-opacity="0.7" />
+  <line x1="462" y1="225" x2="590" y2="225" stroke="#fae09b" stroke-width="2" stroke-opacity="0.7" />
+</svg>

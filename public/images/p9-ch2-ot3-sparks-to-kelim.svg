@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg923" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#22305c"/>
+      <stop offset="60%" stop-color="#0f1836"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <linearGradient id="chalice923" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#fae09b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7cb8e8" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="glow923">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg923)"/>
+  <g filter="url(#glow923)">
+    <line x1="400" y1="25" x2="400" y2="210" stroke="#fff6d6" stroke-width="8" opacity="0.85"/>
+    <path d="M 240 165 L 305 335 L 495 335 L 560 165 Z" fill="url(#chalice923)" stroke="#fae09b" stroke-width="3.5"/>
+    <ellipse cx="400" cy="165" rx="160" ry="26" fill="rgba(255,246,214,0.35)" stroke="#fff6d6" stroke-width="2.5"/>
+    <circle cx="330" cy="275" r="9" fill="#fff6d6"/>
+    <circle cx="400" cy="295" r="11" fill="#fae09b"/>
+    <circle cx="470" cy="275" r="9" fill="#fff6d6"/>
+    <circle cx="365" cy="235" r="8" fill="#7cb8e8"/>
+    <circle cx="435" cy="235" r="8" fill="#7cb8e8"/>
+  </g>
+</svg>

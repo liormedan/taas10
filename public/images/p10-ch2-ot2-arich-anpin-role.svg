@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#18244d" />
+      <stop offset="100%" stop-color="#050816" />
+    </radialGradient>
+    <linearGradient id="pillar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8dc" stop-opacity="0.92" />
+      <stop offset="50%" stop-color="#7cb8e8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.35" />
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <rect x="352" y="45" width="96" height="360" rx="48" fill="url(#pillar)" fill-opacity="0.28" stroke="#7cb8e8" stroke-width="2.6" filter="url(#glow)" />
+  <line x1="400" y1="55" x2="400" y2="395" stroke="#fff8dc" stroke-width="4" stroke-opacity="0.85" />
+  <g stroke="#fae09b" stroke-width="2.2" fill="none" stroke-opacity="0.75">
+    <path d="M448 135 C520 135 550 115 615 115" />
+    <path d="M352 135 C280 135 250 115 185 115" />
+    <path d="M448 295 C520 295 550 315 615 315" stroke="#7cb8e8" />
+    <path d="M352 295 C280 295 250 315 185 315" stroke="#a5b4fc" />
+  </g>
+  <circle cx="645" cy="115" r="34" fill="rgba(250,224,155,0.22)" stroke="#fae09b" stroke-width="2" />
+  <circle cx="155" cy="115" r="34" fill="rgba(165,180,252,0.22)" stroke="#a5b4fc" stroke-width="2" />
+  <circle cx="645" cy="315" r="34" fill="rgba(124,184,232,0.22)" stroke="#7cb8e8" stroke-width="2" />
+  <circle cx="155" cy="315" r="34" fill="rgba(244,114,182,0.22)" stroke="#f472b6" stroke-width="2" />
+  <circle cx="400" cy="95" r="20" fill="#fff8dc" />
+</svg>

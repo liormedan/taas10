@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1e2d5c"/>
+      <stop offset="60%" stop-color="#0d1429"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </radialGradient>
+    <radialGradient id="core3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#fde68a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g3"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <circle cx="400" cy="225" r="180" fill="none" stroke="#fde68a" stroke-width="1.2" opacity="0.35"/>
+  <circle cx="400" cy="225" r="145" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-dasharray="6 6" opacity="0.55"/>
+  <circle cx="400" cy="225" r="95" fill="url(#core3)"/>
+  <circle cx="400" cy="225" r="34" fill="#fffbeb" opacity="0.92" filter="url(#g3)"/>
+  <!-- 13 golden stars around the sacred circle -->
+  <g stroke="#fde68a" stroke-width="1.4" opacity="0.55">
+    <line x1="400" y1="225" x2="400" y2="80"/>
+    <line x1="400" y1="225" x2="467" y2="96"/>
+    <line x1="400" y1="225" x2="519" y2="143"/>
+    <line x1="400" y1="225" x2="544" y2="207"/>
+    <line x1="400" y1="225" x2="536" y2="276"/>
+    <line x1="400" y1="225" x2="496" y2="333"/>
+    <line x1="400" y1="225" x2="435" y2="366"/>
+    <line x1="400" y1="225" x2="365" y2="366"/>
+    <line x1="400" y1="225" x2="304" y2="333"/>
+    <line x1="400" y1="225" x2="264" y2="276"/>
+    <line x1="400" y1="225" x2="256" y2="207"/>
+    <line x1="400" y1="225" x2="281" y2="143"/>
+    <line x1="400" y1="225" x2="333" y2="96"/>
+  </g>
+  <g fill="#fff6d6" stroke="#f59e0b" stroke-width="2" filter="url(#g3)">
+    <circle cx="400" cy="80" r="9"/><circle cx="467" cy="96" r="9"/><circle cx="519" cy="143" r="9"/>
+    <circle cx="544" cy="207" r="9"/><circle cx="536" cy="276" r="9"/><circle cx="496" cy="333" r="9"/>
+    <circle cx="435" cy="366" r="9"/><circle cx="365" cy="366" r="9"/><circle cx="304" cy="333" r="9"/>
+    <circle cx="264" cy="276" r="9"/><circle cx="256" cy="207" r="9"/><circle cx="281" cy="143" r="9"/>
+    <circle cx="333" cy="96" r="9"/>
+  </g>
+</svg>

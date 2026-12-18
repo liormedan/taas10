@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg912" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#1a2754"/>
+      <stop offset="60%" stop-color="#0d1530"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <linearGradient id="beam912" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7cb8e8"/>
+      <stop offset="100%" stop-color="#fff6d6"/>
+    </linearGradient>
+    <filter id="glow912">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg912)"/>
+  <g filter="url(#glow912)">
+    <circle cx="345" cy="150" r="88" fill="rgba(250,224,155,0.22)" stroke="#fae09b" stroke-width="3"/>
+    <circle cx="455" cy="150" r="88" fill="rgba(165,180,252,0.22)" stroke="#a5b4fc" stroke-width="3"/>
+    <ellipse cx="400" cy="150" rx="33" ry="64" fill="#fff6d6" opacity="0.72"/>
+    <line x1="400" y1="382" x2="400" y2="195" stroke="url(#beam912)" stroke-width="5"/>
+    <circle cx="400" cy="382" r="28" fill="rgba(124,184,232,0.35)" stroke="#7cb8e8" stroke-width="2.5"/>
+    <circle cx="400" cy="382" r="52" fill="none" stroke="#7cb8e8" stroke-width="1.5" stroke-dasharray="5 6" opacity="0.6"/>
+  </g>
+</svg>
