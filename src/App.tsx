@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import {
-  BookOpen,
   Sun,
   Moon,
   Menu,
@@ -13,7 +12,6 @@ import {
   Layers,
   Award,
   Loader2,
-  Search,
   Home,
   Maximize2,
   Minimize2,
@@ -28,6 +26,7 @@ import { GlossaryModal } from './components/GlossaryModal';
 import { Part7ReviewLab } from './components/Part7ReviewLab';
 import { HomePage, LastVisitedRecord } from './components/HomePage';
 import { SearchModal } from './components/SearchModal';
+import { ProfileMenu, FontScale } from './components/ProfileMenu';
 import { Button } from './components/ui/button';
 import { Card } from './components/ui/card';
 import { Badge } from './components/ui/badge';
@@ -44,8 +43,6 @@ const STORAGE_THEME_KEY = 'taas10-theme';
 const STORAGE_PROGRESS_KEY = 'taas10-completed-otiyot';
 const STORAGE_LAST_VISITED_KEY = 'taas10-last-visited';
 const STORAGE_FONT_SCALE_KEY = 'taas10-font-scale';
-
-type FontScale = 'normal' | 'large' | 'xlarge';
 
 interface ParsedHash {
   isHome: boolean;
@@ -218,13 +215,6 @@ export function App() {
     document.documentElement.setAttribute('data-font-scale', fontScale);
     localStorage.setItem(STORAGE_FONT_SCALE_KEY, fontScale);
   }, [fontScale]);
-
-  const cycleFontScale = (dir: 1 | -1) => {
-    const order: FontScale[] = ['normal', 'large', 'xlarge'];
-    const idx = order.indexOf(fontScale);
-    const nextIdx = Math.min(order.length - 1, Math.max(0, idx + dir));
-    setFontScale(order[nextIdx]);
-  };
 
   useEffect(() => {
     localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(completedIds));
@@ -445,46 +435,6 @@ export function App() {
             </Button>
           )}
 
-          <Button
-            type="button"
-            variant="outline"
-            size="default"
-            onClick={() => setSearchOpen(true)}
-            title="חיפוש מהיר בחלקים ובמילון (Ctrl+K)"
-          >
-            <Search size={15} />
-            <span className="hidden sm:inline">חיפוש</span>
-            <kbd className="hidden md:inline-block text-[10px] px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--muted-foreground)] border border-[var(--border)]">
-              Ctrl+K
-            </kbd>
-          </Button>
-
-          {/* Font Size Control (א- / א+) */}
-          <div
-            className="inline-flex items-center rounded-lg border border-[var(--border)] bg-[var(--secondary)]/50 p-0.5"
-            role="group"
-            aria-label="גודל גופן לקריאה"
-          >
-            <button
-              type="button"
-              onClick={() => cycleFontScale(-1)}
-              disabled={fontScale === 'normal'}
-              title="הקטן גופן"
-              className="px-2 py-1 text-xs font-bold text-[var(--foreground)] disabled:opacity-35 hover:text-[var(--accent-gold)] bg-transparent border-0 cursor-pointer"
-            >
-              א-
-            </button>
-            <button
-              type="button"
-              onClick={() => cycleFontScale(1)}
-              disabled={fontScale === 'xlarge'}
-              title="הגדל גופן"
-              className="px-2 py-1 text-sm font-extrabold text-[var(--foreground)] disabled:opacity-35 hover:text-[var(--accent-gold)] bg-transparent border-0 cursor-pointer"
-            >
-              א+
-            </button>
-          </div>
-
           {!isHomeMode && (
             <Button
               type="button"
@@ -501,19 +451,6 @@ export function App() {
 
           <Button
             type="button"
-            variant="gold"
-            size="default"
-            onClick={() => {
-              setSelectedTermId(null);
-              setGlossaryOpen(true);
-            }}
-          >
-            <BookOpen size={16} />
-            <span className="hidden sm:inline">מילון מושגים</span>
-          </Button>
-
-          <Button
-            type="button"
             variant="outline"
             size="icon"
             onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
@@ -522,6 +459,17 @@ export function App() {
           >
             {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
           </Button>
+
+          <ProfileMenu
+            fontScale={fontScale}
+            onChangeFontScale={setFontScale}
+            onOpenSearch={() => setSearchOpen(true)}
+            onOpenGlossary={() => {
+              setSelectedTermId(null);
+              setGlossaryOpen(true);
+            }}
+            completedCount={completedIds.length}
+          />
         </div>
       </header>
 
