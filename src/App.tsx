@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import {
   Menu,
   X,
@@ -17,10 +17,20 @@ import { PARTS_META, FOUR_GATES } from './data/catalog';
 import { loadPartChapters } from './data/parts/loader';
 import { ChapterData } from './data/types';
 import { OtiyaView } from './components/OtiyaView';
-import { GlossaryModal } from './components/GlossaryModal';
-import { Part7ReviewLab } from './components/Part7ReviewLab';
-import { SearchModal } from './components/SearchModal';
 import { ProfileMenu, FontScale } from './components/ProfileMenu';
+
+const Part7ReviewLab = lazy(() =>
+  import('./components/Part7ReviewLab').then((m) => ({
+    default: m.Part7ReviewLab,
+  }))
+);
+
+const SearchModal = lazy(() =>
+  import('./components/SearchModal').then((m) => ({ default: m.SearchModal }))
+);
+const GlossaryModal = lazy(() =>
+  import('./components/GlossaryModal').then((m) => ({ default: m.GlossaryModal }))
+);
 import { Button } from './components/ui/button';
 import { Card } from './components/ui/card';
 import { Badge } from './components/ui/badge';
@@ -681,7 +691,18 @@ export function App() {
             </nav>
 
             {isReviewMode && hasReviewLab ? (
-              <Part7ReviewLab partId={activePart.id} />
+              <Suspense
+                fallback={
+                  <Card className="p-12 flex flex-col items-center justify-center gap-3 text-center">
+                    <Loader2 size={32} className="animate-spin text-[var(--accent-gold)]" />
+                    <p className="m-0 text-sm text-[var(--muted-foreground)]">
+                      טוען את מעבדת החזרה...
+                    </p>
+                  </Card>
+                }
+              >
+                <Part7ReviewLab partId={activePart.id} />
+              </Suspense>
             ) : loadError ? (
               <Card className="p-10 flex flex-col items-center justify-center gap-3 text-center">
                 <p className="m-0 text-sm font-semibold text-[var(--foreground)]">
@@ -818,21 +839,29 @@ export function App() {
           )}
       </div>
 
-      {/* Quick Search Modal */}
-      <SearchModal
-        isOpen={searchOpen}
-        onClose={() => setSearchOpen(false)}
-        onSelectPart={(partId) => handleSelectPartById(partId, false)}
-        onSelectTerm={(termId) => handleOpenTerm(termId)}
-      />
+      {/* Quick Search Modal (lazy loaded) */}
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <SearchModal
+            isOpen={searchOpen}
+            onClose={() => setSearchOpen(false)}
+            onSelectPart={(partId) => handleSelectPartById(partId, false)}
+            onSelectTerm={(termId) => handleOpenTerm(termId)}
+          />
+        </Suspense>
+      )}
 
-      {/* Glossary Slide-over Modal */}
-      <GlossaryModal
-        selectedTermId={selectedTermId}
-        isOpen={glossaryOpen}
-        onClose={() => setGlossaryOpen(false)}
-        onSelectTerm={(id) => setSelectedTermId(id || null)}
-      />
+      {/* Glossary Slide-over Modal (lazy loaded) */}
+      {glossaryOpen && (
+        <Suspense fallback={null}>
+          <GlossaryModal
+            selectedTermId={selectedTermId}
+            isOpen={glossaryOpen}
+            onClose={() => setGlossaryOpen(false)}
+            onSelectTerm={(id) => setSelectedTermId(id || null)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }
