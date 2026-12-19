@@ -222,6 +222,26 @@ export function App() {
     }
   }, [completedIds]);
 
+  // Lock background scroll when mobile drawer or modals are open
+  useEffect(() => {
+    const locked = isSidebarOpen || searchOpen || glossaryOpen;
+    if (!locked) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [isSidebarOpen, searchOpen, glossaryOpen]);
+
+  // Keep active sidebar item in view when navigating
+  useEffect(() => {
+    if (isLoadingPart || !currentOtiya) return;
+    const el = document.querySelector<HTMLElement>('.sidebar .otiya-nav-item.active');
+    if (el) {
+      el.scrollIntoView({ block: 'nearest' });
+    }
+  }, [isLoadingPart, currentOtiya?.id]);
+
   // Sync URL hash and dynamic document.title
   useEffect(() => {
     if (!activePart || isLoadingPart) return;
