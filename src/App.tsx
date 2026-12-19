@@ -82,7 +82,7 @@ export function App() {
   const [chapters, setChapters] = useState<ChapterData[]>([]);
   const [isLoadingPart, setIsLoadingPart] = useState(true);
 
-  // All chapters start COLLAPSED by default; clicking a chapter opens its sub-items
+  // All chapters start OPEN by default when loaded
   const [openChapters, setOpenChapters] = useState<string[]>([]);
   // 16-parts switcher accordion starts collapsed by default too (clean sidebar)
   const [openPartsSection, setOpenPartsSection] = useState<string>('');
@@ -126,6 +126,7 @@ export function App() {
     loadPartChapters(activePart.id).then((loaded) => {
       if (cancelled) return;
       setChapters(loaded);
+      setOpenChapters(loaded.map((c) => c.id));
       if (loaded.length > 0) {
         let chIdx = 0;
         let otIdx = 0;
@@ -279,8 +280,6 @@ export function App() {
     setSelectedChapterIndex(0);
     setSelectedOtiyaIndex(0);
     setIsReviewMode(openReview);
-    // Keep chapters collapsed by default when switching parts
-    setOpenChapters([]);
     setOpenPartsSection('');
     setIsSidebarOpen(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
