@@ -1,7 +1,5 @@
 import { useState, useEffect } from 'react';
 import {
-  Sun,
-  Moon,
   Menu,
   X,
   CheckCircle2,
@@ -13,8 +11,6 @@ import {
   Award,
   Loader2,
   Home,
-  Maximize2,
-  Minimize2,
   Check,
   ListTree,
 } from 'lucide-react';
@@ -424,48 +420,14 @@ export function App() {
         </div>
 
         <div className="navbar-left">
-          {!isHomeMode && (
-            <Button
-              type="button"
-              variant="outline"
-              size="default"
-              onClick={handleGoHome}
-              title="מפת ט״ז חלקי הספר"
-              className="hidden sm:inline-flex"
-            >
-              <Home size={15} />
-              <span>מפת הספר</span>
-            </Button>
-          )}
-
-          {!isHomeMode && (
-            <Button
-              type="button"
-              variant={isFocusMode ? 'gold' : 'outline'}
-              size="default"
-              onClick={() => setIsFocusMode((v) => !v)}
-              title={isFocusMode ? 'צא ממצב מיקוד והצג תפריט' : 'מצב מיקוד — הסתר תפריט לקריאה נקייה'}
-              className="hidden lg:inline-flex"
-            >
-              {isFocusMode ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
-              <span>{isFocusMode ? 'הצג תפריט' : 'מיקוד'}</span>
-            </Button>
-          )}
-
-          <Button
-            type="button"
-            variant="outline"
-            size="icon"
-            onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-            title={theme === 'dark' ? 'מעבר למצב יום' : 'מעבר למצב לילה'}
-            aria-label={theme === 'dark' ? 'מעבר למצב יום' : 'מעבר למצב לילה'}
-          >
-            {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
-          </Button>
-
           <ProfileMenu
             fontScale={fontScale}
             onChangeFontScale={setFontScale}
+            theme={theme}
+            onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+            isFocusMode={isFocusMode}
+            onToggleFocusMode={() => setIsFocusMode((v) => !v)}
+            showFocusMode={!isHomeMode}
             onOpenSearch={() => setSearchOpen(true)}
             onOpenGlossary={() => {
               setSelectedTermId(null);

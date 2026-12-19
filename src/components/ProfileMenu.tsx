@@ -1,5 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
-import { BookOpen, Search, Type, User } from 'lucide-react';
+import {
+  BookOpen,
+  Maximize2,
+  Minimize2,
+  Moon,
+  Search,
+  Sun,
+  Type,
+  User,
+} from 'lucide-react';
 import { Button } from './ui/button';
 import { cn } from '../lib/utils';
 
@@ -8,12 +17,21 @@ export type FontScale = 'normal' | 'large' | 'xlarge';
 interface ProfileMenuProps {
   fontScale: FontScale;
   onChangeFontScale: (scale: FontScale) => void;
+  theme: 'dark' | 'light';
+  onToggleTheme: () => void;
+  isFocusMode: boolean;
+  onToggleFocusMode: () => void;
+  showFocusMode?: boolean;
   onOpenSearch: () => void;
   onOpenGlossary: () => void;
   completedCount?: number;
 }
 
-const FONT_SCALE_OPTIONS: { value: FontScale; label: string; previewClass: string }[] = [
+const FONT_SCALE_OPTIONS: {
+  value: FontScale;
+  label: string;
+  previewClass: string;
+}[] = [
   { value: 'normal', label: 'רגיל', previewClass: 'text-xs' },
   { value: 'large', label: 'גדול', previewClass: 'text-sm' },
   { value: 'xlarge', label: 'ענק', previewClass: 'text-base' },
@@ -22,6 +40,11 @@ const FONT_SCALE_OPTIONS: { value: FontScale; label: string; previewClass: strin
 export function ProfileMenu({
   fontScale,
   onChangeFontScale,
+  theme,
+  onToggleTheme,
+  isFocusMode,
+  onToggleFocusMode,
+  showFocusMode = true,
   onOpenSearch,
   onOpenGlossary,
   completedCount,
@@ -83,13 +106,11 @@ export function ProfileMenu({
             </div>
             <div className="min-w-0">
               <div className="text-sm font-bold leading-tight">פרופיל</div>
-              {typeof completedCount === 'number' && (
-                <div className="text-[11px] text-[var(--muted-foreground)] mt-0.5">
-                  {completedCount > 0
-                    ? `הושלמו ${completedCount} אותיות`
-                    : 'ניהול כלים ותצוגה'}
-                </div>
-              )}
+              <div className="text-[11px] text-[var(--muted-foreground)] mt-0.5">
+                {typeof completedCount === 'number' && completedCount > 0
+                  ? `הושלמו ${completedCount} אותיות`
+                  : 'ניהול כלים ותצוגה'}
+              </div>
             </div>
           </div>
 
@@ -126,41 +147,89 @@ export function ProfileMenu({
             </button>
           </div>
 
-          <div className="border-t border-[var(--border-subtle)] px-3 py-2.5">
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-[var(--muted-foreground)] mb-2">
-              <Type size={13} />
-              <span>גודל גופן לקריאה</span>
+          <div className="border-t border-[var(--border-subtle)] px-3 py-2.5 flex flex-col gap-2.5">
+            <div>
+              <div className="flex items-center gap-1.5 text-xs font-semibold text-[var(--muted-foreground)] mb-2">
+                <Type size={13} />
+                <span>גודל גופן לקריאה</span>
+              </div>
+              <div
+                role="group"
+                aria-label="גודל גופן לקריאה"
+                className="grid grid-cols-3 gap-1 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/50 p-1"
+              >
+                {FONT_SCALE_OPTIONS.map((option) => {
+                  const isActive = fontScale === option.value;
+                  return (
+                    <button
+                      key={option.value}
+                      type="button"
+                      onClick={() => onChangeFontScale(option.value)}
+                      aria-pressed={isActive}
+                      className={cn(
+                        'flex flex-col items-center justify-center rounded-md py-1.5 px-1 transition-colors border cursor-pointer',
+                        isActive
+                          ? 'bg-[var(--card)] text-[var(--accent-gold)] border-[var(--border-gold)] font-bold shadow-sm'
+                          : 'bg-transparent text-[var(--foreground)] border-transparent hover:bg-[var(--card)]/60'
+                      )}
+                    >
+                      <span
+                        className={cn(
+                          'leading-none font-bold',
+                          option.previewClass
+                        )}
+                      >
+                        א
+                      </span>
+                      <span className="text-[11px] mt-1 leading-none">
+                        {option.label}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-            <div
-              role="group"
-              aria-label="גודל גופן לקריאה"
-              className="grid grid-cols-3 gap-1 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/50 p-1"
-            >
-              {FONT_SCALE_OPTIONS.map((option) => {
-                const isActive = fontScale === option.value;
-                return (
-                  <button
-                    key={option.value}
-                    type="button"
-                    onClick={() => onChangeFontScale(option.value)}
-                    aria-pressed={isActive}
-                    className={cn(
-                      'flex flex-col items-center justify-center rounded-md py-1.5 px-1 transition-colors border cursor-pointer',
-                      isActive
-                        ? 'bg-[var(--card)] text-[var(--accent-gold)] border-[var(--border-gold)] font-bold shadow-sm'
-                        : 'bg-transparent text-[var(--foreground)] border-transparent hover:bg-[var(--card)]/60'
-                    )}
-                  >
-                    <span className={cn('leading-none font-bold', option.previewClass)}>
-                      א
-                    </span>
-                    <span className="text-[11px] mt-1 leading-none">
-                      {option.label}
-                    </span>
-                  </button>
-                );
-              })}
+
+            <div className="flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-2.5">
+              <span className="text-xs font-semibold text-[var(--muted-foreground)]">
+                ערכת צבעים
+              </span>
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={onToggleTheme}
+                className="h-8 gap-1.5 text-xs"
+              >
+                {theme === 'dark' ? <Sun size={14} /> : <Moon size={14} />}
+                <span>{theme === 'dark' ? 'מצב יום' : 'מצב לילה'}</span>
+              </Button>
             </div>
+
+            {showFocusMode && (
+              <div className="hidden lg:flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-2.5">
+                <span className="text-xs font-semibold text-[var(--muted-foreground)]">
+                  מצב מיקוד
+                </span>
+                <Button
+                  type="button"
+                  variant={isFocusMode ? 'gold' : 'outline'}
+                  size="sm"
+                  onClick={() => {
+                    onToggleFocusMode();
+                    setOpen(false);
+                  }}
+                  className="h-8 gap-1.5 text-xs"
+                >
+                  {isFocusMode ? (
+                    <Minimize2 size={14} />
+                  ) : (
+                    <Maximize2 size={14} />
+                  )}
+                  <span>{isFocusMode ? 'הצג תפריט' : 'הסתר תפריט'}</span>
+                </Button>
+              </div>
+            )}
           </div>
         </div>
       )}
