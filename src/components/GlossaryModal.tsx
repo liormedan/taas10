@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { X, BookOpen, Lightbulb, Search } from 'lucide-react';
 import { GLOSSARY } from '../data/glossary';
 
@@ -16,6 +16,15 @@ export const GlossaryModal: React.FC<GlossaryModalProps> = ({
   onSelectTerm,
 }) => {
   const [query, setQuery] = useState('');
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
