@@ -54,8 +54,11 @@ interface ParsedHash {
 
 function parseHashRoute(): ParsedHash {
   const raw = window.location.hash.replace(/^#\/?/, '').trim();
-  if (!raw || raw === 'home') {
+  if (raw === 'home') {
     return { isHome: true, partIdx: 0, chId: null, otId: null, isReview: false };
+  }
+  if (!raw) {
+    return { isHome: false, partIdx: 0, chId: null, otId: null, isReview: false };
   }
   const [partId, chId, otId] = raw.split('/');
   const partIdx = PARTS_META.findIndex((p) => p.id === partId && p.available);
@@ -71,7 +74,7 @@ function parseHashRoute(): ParsedHash {
       isReview: false,
     };
   }
-  return { isHome: true, partIdx: 0, chId: null, otId: null, isReview: false };
+  return { isHome: false, partIdx: 0, chId: null, otId: null, isReview: false };
 }
 
 export function App() {
