@@ -81,6 +81,8 @@ export function App() {
   // Dynamic lazy-loaded chapters for the active part
   const [chapters, setChapters] = useState<ChapterData[]>([]);
   const [isLoadingPart, setIsLoadingPart] = useState(true);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [loadAttempt, setLoadAttempt] = useState(0);
 
   // All chapters start OPEN by default when loaded
   const [openChapters, setOpenChapters] = useState<string[]>([]);
@@ -123,37 +125,44 @@ export function App() {
   useEffect(() => {
     let cancelled = false;
     setIsLoadingPart(true);
-    loadPartChapters(activePart.id).then((loaded) => {
-      if (cancelled) return;
-      setChapters(loaded);
-      setOpenChapters(loaded.map((c) => c.id));
-      if (loaded.length > 0) {
-        let chIdx = 0;
-        let otIdx = 0;
-        if (pendingRoute.chId) {
-          const foundCh = loaded.findIndex((c) => c.id === pendingRoute.chId);
-          if (foundCh !== -1) {
-            chIdx = foundCh;
-            if (pendingRoute.otId) {
-              const foundOt = loaded[chIdx].otiyot.findIndex(
-                (o) => o.id === pendingRoute.otId
-              );
-              if (foundOt !== -1) otIdx = foundOt;
+    setLoadError(null);
+    loadPartChapters(activePart.id)
+      .then((loaded) => {
+        if (cancelled) return;
+        setChapters(loaded);
+        setOpenChapters(loaded.map((c) => c.id));
+        if (loaded.length > 0) {
+          let chIdx = 0;
+          let otIdx = 0;
+          if (pendingRoute.chId) {
+            const foundCh = loaded.findIndex((c) => c.id === pendingRoute.chId);
+            if (foundCh !== -1) {
+              chIdx = foundCh;
+              if (pendingRoute.otId) {
+                const foundOt = loaded[chIdx].otiyot.findIndex(
+                  (o) => o.id === pendingRoute.otId
+                );
+                if (foundOt !== -1) otIdx = foundOt;
+              }
             }
           }
+          setSelectedChapterIndex(chIdx);
+          setSelectedOtiyaIndex(otIdx);
+        } else {
+          setSelectedChapterIndex(0);
+          setSelectedOtiyaIndex(0);
         }
-        setSelectedChapterIndex(chIdx);
-        setSelectedOtiyaIndex(otIdx);
-      } else {
-        setSelectedChapterIndex(0);
-        setSelectedOtiyaIndex(0);
-      }
-      setIsLoadingPart(false);
-    });
+        setIsLoadingPart(false);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setLoadError('לא ניתן לטעון את החלק כרגע. בדוק את החיבור לרשת ונסה שוב.');
+        setIsLoadingPart(false);
+      });
     return () => {
       cancelled = true;
     };
-  }, [activePart.id, pendingRoute.chId, pendingRoute.otId]);
+  }, [activePart.id, pendingRoute.chId, pendingRoute.otId, loadAttempt]);
 
   const activeChapter = chapters[selectedChapterIndex] ?? chapters[0];
   const currentOtiya =
@@ -189,16 +198,28 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem(STORAGE_THEME_KEY, theme);
+    try {
+      localStorage.setItem(STORAGE_THEME_KEY, theme);
+    } catch {
+      // ignore storage errors
+    }
   }, [theme]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-font-scale', fontScale);
-    localStorage.setItem(STORAGE_FONT_SCALE_KEY, fontScale);
+    try {
+      localStorage.setItem(STORAGE_FONT_SCALE_KEY, fontScale);
+    } catch {
+      // ignore storage errors
+    }
   }, [fontScale]);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(completedIds));
+    try {
+      localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(completedIds));
+    } catch {
+      // ignore storage errors
+    }
   }, [completedIds]);
 
   // Sync URL hash and dynamic document.title
@@ -641,6 +662,20 @@ export function App() {
 
             {isReviewMode && hasReviewLab ? (
               <Part7ReviewLab partId={activePart.id} />
+            ) : loadError ? (
+              <Card className="p-10 flex flex-col items-center justify-center gap-3 text-center">
+                <p className="m-0 text-sm font-semibold text-[var(--foreground)]">
+                  {loadError}
+                </p>
+                <Button
+                  type="button"
+                  variant="gold"
+                  size="default"
+                  onClick={() => setLoadAttempt((n) => n + 1)}
+                >
+                  נסה שוב
+                </Button>
+              </Card>
             ) : isLoadingPart || !activeChapter || !currentOtiya ? (
               <Card className="p-12 flex flex-col items-center justify-center gap-3 text-center">
                 <Loader2 size={32} className="animate-spin text-[var(--accent-gold)]" />
