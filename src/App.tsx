@@ -10,7 +10,6 @@ import {
   Layers,
   Award,
   Loader2,
-  Home,
   Check,
   ListTree,
 } from 'lucide-react';
@@ -20,7 +19,6 @@ import { ChapterData } from './data/types';
 import { OtiyaView } from './components/OtiyaView';
 import { GlossaryModal } from './components/GlossaryModal';
 import { Part7ReviewLab } from './components/Part7ReviewLab';
-import { HomePage, LastVisitedRecord } from './components/HomePage';
 import { SearchModal } from './components/SearchModal';
 import { ProfileMenu, FontScale } from './components/ProfileMenu';
 import { Button } from './components/ui/button';
@@ -37,11 +35,9 @@ import { cn } from './lib/utils';
 
 const STORAGE_THEME_KEY = 'taas10-theme';
 const STORAGE_PROGRESS_KEY = 'taas10-completed-otiyot';
-const STORAGE_LAST_VISITED_KEY = 'taas10-last-visited';
 const STORAGE_FONT_SCALE_KEY = 'taas10-font-scale';
 
 interface ParsedHash {
-  isHome: boolean;
   partIdx: number;
   chId: string | null;
   otId: string | null;
@@ -50,32 +46,27 @@ interface ParsedHash {
 
 function parseHashRoute(): ParsedHash {
   const raw = window.location.hash.replace(/^#\/?/, '').trim();
-  if (raw === 'home') {
-    return { isHome: true, partIdx: 0, chId: null, otId: null, isReview: false };
-  }
-  if (!raw) {
-    return { isHome: false, partIdx: 0, chId: null, otId: null, isReview: false };
+  if (!raw || raw === 'home') {
+    return { partIdx: 0, chId: null, otId: null, isReview: false };
   }
   const [partId, chId, otId] = raw.split('/');
   const partIdx = PARTS_META.findIndex((p) => p.id === partId && p.available);
   if (partIdx !== -1) {
     if (chId === 'review') {
-      return { isHome: false, partIdx, chId: null, otId: null, isReview: true };
+      return { partIdx, chId: null, otId: null, isReview: true };
     }
     return {
-      isHome: false,
       partIdx,
       chId: chId ?? null,
       otId: otId ?? null,
       isReview: false,
     };
   }
-  return { isHome: false, partIdx: 0, chId: null, otId: null, isReview: false };
+  return { partIdx: 0, chId: null, otId: null, isReview: false };
 }
 
 export function App() {
   const initialRoute = parseHashRoute();
-  const [isHomeMode, setIsHomeMode] = useState(initialRoute.isHome);
   const [selectedPartIndex, setSelectedPartIndex] = useState(
     initialRoute.partIdx
   );
@@ -89,7 +80,7 @@ export function App() {
 
   // Dynamic lazy-loaded chapters for the active part
   const [chapters, setChapters] = useState<ChapterData[]>([]);
-  const [isLoadingPart, setIsLoadingPart] = useState(!initialRoute.isHome);
+  const [isLoadingPart, setIsLoadingPart] = useState(true);
 
   // All chapters start COLLAPSED by default; clicking a chapter opens its sub-items
   const [openChapters, setOpenChapters] = useState<string[]>([]);
@@ -114,15 +105,6 @@ export function App() {
       return [];
     }
   });
-  const [lastVisited, setLastVisited] = useState<LastVisitedRecord | null>(() => {
-    try {
-      const saved = localStorage.getItem(STORAGE_LAST_VISITED_KEY);
-      return saved ? JSON.parse(saved) : null;
-    } catch {
-      return null;
-    }
-  });
-
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [glossaryOpen, setGlossaryOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -137,9 +119,8 @@ export function App() {
       ? PARTS_META[selectedPartIndex + 1]
       : null;
 
-  // Lazy load chapters whenever activePart changes (when not on Home)
+  // Lazy load chapters whenever activePart changes
   useEffect(() => {
-    if (isHomeMode) return;
     let cancelled = false;
     setIsLoadingPart(true);
     loadPartChapters(activePart.id).then((loaded) => {
@@ -171,7 +152,7 @@ export function App() {
     return () => {
       cancelled = true;
     };
-  }, [isHomeMode, activePart.id, pendingRoute.chId, pendingRoute.otId]);
+  }, [activePart.id, pendingRoute.chId, pendingRoute.otId]);
 
   const activeChapter = chapters[selectedChapterIndex] ?? chapters[0];
   const currentOtiya =
@@ -219,15 +200,8 @@ export function App() {
     localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(completedIds));
   }, [completedIds]);
 
-  // Sync URL hash, lastVisited, and dynamic document.title
+  // Sync URL hash and dynamic document.title
   useEffect(() => {
-    if (isHomeMode) {
-      if (window.location.hash && window.location.hash !== '#/') {
-        window.history.replaceState(null, '', '#/');
-      }
-      document.title = 'תלמוד עשר הספירות — לימוד ויזואלי ופשוט על פי האר״י';
-      return;
-    }
     if (!activePart || isLoadingPart) return;
     if (isReviewMode && hasReviewLab) {
       const targetHash = `#/${activePart.id}/review`;
@@ -243,23 +217,7 @@ export function App() {
       window.history.replaceState(null, '', targetHash);
     }
     document.title = `${activePart.hebrewNumber} ${activeChapter.numberLabel} אות ${currentOtiya.letter}׳ — ${currentOtiya.shortTitle} | תלמוד עשר הספירות`;
-
-    const record: LastVisitedRecord = {
-      partId: activePart.id,
-      chId: activeChapter.id,
-      otId: currentOtiya.id,
-      partLabel: activePart.hebrewNumber,
-      partTitle: activePart.title,
-      otiyaTitle: currentOtiya.shortTitle,
-    };
-    setLastVisited(record);
-    try {
-      localStorage.setItem(STORAGE_LAST_VISITED_KEY, JSON.stringify(record));
-    } catch {
-      // ignore storage quota
-    }
   }, [
-    isHomeMode,
     activePart,
     activeChapter,
     currentOtiya,
@@ -271,12 +229,9 @@ export function App() {
   useEffect(() => {
     const onHashChange = () => {
       const route = parseHashRoute();
-      setIsHomeMode(route.isHome);
-      if (!route.isHome) {
-        setSelectedPartIndex(route.partIdx);
-        setPendingRoute({ chId: route.chId, otId: route.otId });
-        setIsReviewMode(route.isReview);
-      }
+      setSelectedPartIndex(route.partIdx);
+      setPendingRoute({ chId: route.chId, otId: route.otId });
+      setIsReviewMode(route.isReview);
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
@@ -290,7 +245,7 @@ export function App() {
         setSearchOpen((v) => !v);
         return;
       }
-      if (isHomeMode || isReviewMode || searchOpen || glossaryOpen) return;
+      if (isReviewMode || searchOpen || glossaryOpen) return;
       const target = e.target as HTMLElement | null;
       if (
         target &&
@@ -314,19 +269,11 @@ export function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isHomeMode, isReviewMode, searchOpen, glossaryOpen, prevItem, nextItem]);
-
-  const handleGoHome = () => {
-    setIsHomeMode(true);
-    setIsReviewMode(false);
-    setIsSidebarOpen(false);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+  }, [isReviewMode, searchOpen, glossaryOpen, prevItem, nextItem]);
 
   const handleSelectPartById = (partId: string, openReview = false) => {
     const idx = PARTS_META.findIndex((p) => p.id === partId && p.available);
     if (idx === -1) return;
-    setIsHomeMode(false);
     setSelectedPartIndex(idx);
     setPendingRoute({ chId: null, otId: null });
     setSelectedChapterIndex(0);
@@ -343,27 +290,6 @@ export function App() {
     const targetPart = PARTS_META[partIdx];
     if (!targetPart || !targetPart.available) return;
     handleSelectPartById(targetPart.id, false);
-  };
-
-  const handleContinueLast = () => {
-    if (!lastVisited) {
-      handleSelectPartById('part-1');
-      return;
-    }
-    const idx = PARTS_META.findIndex(
-      (p) => p.id === lastVisited.partId && p.available
-    );
-    if (idx === -1) {
-      handleSelectPartById('part-1');
-      return;
-    }
-    setIsHomeMode(false);
-    setSelectedPartIndex(idx);
-    setPendingRoute({ chId: lastVisited.chId, otId: lastVisited.otId });
-    setIsReviewMode(false);
-    setOpenChapters([]);
-    setIsSidebarOpen(false);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleSelectPosition = (chIdx: number, otIdx: number) => {
@@ -390,24 +316,22 @@ export function App() {
       {/* Top Navbar (shadcn styled) */}
       <header className="top-navbar">
         <div className="navbar-right">
-          {!isHomeMode && (
-            <Button
-              type="button"
-              variant="outline"
-              size="icon"
-              className="mobile-menu-btn"
-              onClick={() => setIsSidebarOpen((v) => !v)}
-              aria-label="פתח תפריט לימוד"
-            >
-              {isSidebarOpen ? <X size={18} /> : <Menu size={18} />}
-            </Button>
-          )}
+          <Button
+            type="button"
+            variant="outline"
+            size="icon"
+            className="mobile-menu-btn"
+            onClick={() => setIsSidebarOpen((v) => !v)}
+            aria-label="פתח תפריט לימוד"
+          >
+            {isSidebarOpen ? <X size={18} /> : <Menu size={18} />}
+          </Button>
 
           <button
             type="button"
-            onClick={handleGoHome}
+            onClick={() => handleSelectPart(0)}
             className="brand-block bg-transparent border-0 p-0 text-right cursor-pointer hover:opacity-90 transition-opacity"
-            title="חזרה לדף השער ומפת הספר"
+            title="חלק א׳ — תחילת הספר"
           >
             <div className="brand-emblem" aria-hidden="true">
               <Sparkles size={18} />
@@ -427,7 +351,6 @@ export function App() {
             onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
             isFocusMode={isFocusMode}
             onToggleFocusMode={() => setIsFocusMode((v) => !v)}
-            showFocusMode={!isHomeMode}
             onOpenSearch={() => setSearchOpen(true)}
             onOpenGlossary={() => {
               setSelectedTermId(null);
@@ -438,24 +361,8 @@ export function App() {
         </div>
       </header>
 
-      {/* Main View: Home Page OR Study Workspace */}
-      {isHomeMode ? (
-        <main>
-          <HomePage
-            completedIds={completedIds}
-            lastVisited={lastVisited}
-            onStartPart={(partId) => handleSelectPartById(partId, false)}
-            onContinueLast={handleContinueLast}
-            onOpenReview={(partId) => handleSelectPartById(partId, true)}
-            onOpenSearch={() => setSearchOpen(true)}
-            onOpenGlossary={() => {
-              setSelectedTermId(null);
-              setGlossaryOpen(true);
-            }}
-          />
-        </main>
-      ) : (
-        <div className={cn('workspace-grid', isFocusMode && 'focus-mode')}>
+      {/* Main View: Always-visible Study Workspace */}
+      <div className={cn('workspace-grid', isFocusMode && 'focus-mode')}>
           {isSidebarOpen && (
             <div
               className="sidebar-mobile-backdrop"
@@ -467,15 +374,7 @@ export function App() {
           <aside className={`sidebar ${isSidebarOpen ? 'open' : ''}`} aria-label="תוכן עניינים">
             {/* 1. TOP QUICK PART SWITCHER (All 16 Parts grouped by 4 Gates) */}
             <Card className="p-3.5 flex flex-col gap-2.5 border-[var(--border-gold)]/70">
-              <div className="flex items-center justify-between gap-1.5">
-                <button
-                  type="button"
-                  onClick={handleGoHome}
-                  className="text-[11px] font-bold text-[var(--muted-foreground)] hover:text-[var(--accent-gold)] bg-transparent border-0 p-0 cursor-pointer flex items-center gap-1"
-                >
-                  <Home size={13} />
-                  <span>מפת הספר</span>
-                </button>
+              <div className="flex items-center justify-end gap-1.5">
                 <div className="flex items-center gap-1">
                   <Button
                     type="button"
@@ -724,14 +623,6 @@ export function App() {
           >
             {/* Breadcrumbs Bar */}
             <nav className="breadcrumbs-bar" aria-label="מיקום בספר">
-              <button
-                type="button"
-                onClick={handleGoHome}
-                className="crumb-item bg-transparent border-0 p-0 hover:text-[var(--accent-gold)] cursor-pointer"
-              >
-                מפת הספר
-              </button>
-              <ChevronLeft size={14} className="crumb-sep" />
               <span className="crumb-item">
                 {activePart.hebrewNumber}: {activePart.title}
               </span>
@@ -871,8 +762,7 @@ export function App() {
               </button>
             </nav>
           )}
-        </div>
-      )}
+      </div>
 
       {/* Quick Search Modal */}
       <SearchModal
