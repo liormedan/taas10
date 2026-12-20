@@ -264,8 +264,19 @@ export function App() {
       return;
     }
     if (!activeChapter || !currentOtiya) return;
-    const targetHash = `#/${activePart.id}/${activeChapter.id}/${currentOtiya.id}`;
-    if (window.location.hash !== targetHash) {
+    const isInitialDefault =
+      selectedPartIndex === 0 &&
+      selectedChapterIndex === 0 &&
+      selectedOtiyaIndex === 0 &&
+      !isReviewMode;
+    const targetHash = isInitialDefault
+      ? ''
+      : `#/${activePart.id}/${activeChapter.id}/${currentOtiya.id}`;
+    if (isInitialDefault) {
+      if (window.location.hash) {
+        window.history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    } else if (window.location.hash !== targetHash) {
       window.history.replaceState(null, '', targetHash);
     }
     document.title = `${activePart.hebrewNumber} ${activeChapter.numberLabel} אות ${currentOtiya.letter}׳ — ${currentOtiya.shortTitle} | תלמוד עשר הספירות`;
@@ -273,6 +284,9 @@ export function App() {
     activePart,
     activeChapter,
     currentOtiya,
+    selectedPartIndex,
+    selectedChapterIndex,
+    selectedOtiyaIndex,
     isReviewMode,
     hasReviewLab,
     isLoadingPart,
