@@ -447,7 +447,7 @@ export function App() {
                     disabled={!prevPart}
                     onClick={() => prevPart && handleSelectPart(selectedPartIndex - 1)}
                     title={prevPart ? `עבור אל ${prevPart.hebrewNumber}` : 'זהו החלק הראשון'}
-                    className="h-7 px-2 text-[11px] gap-0.5"
+                    className="h-9 px-2.5 text-[11px] gap-0.5"
                   >
                     <ChevronRight size={13} />
                     <span>הקודם</span>
@@ -459,7 +459,7 @@ export function App() {
                     disabled={!nextPart}
                     onClick={() => nextPart && handleSelectPart(selectedPartIndex + 1)}
                     title={nextPart ? `עבור אל ${nextPart.hebrewNumber}` : 'זהו החלק האחרון'}
-                    className="h-7 px-2 text-[11px] gap-0.5"
+                    className="h-9 px-2.5 text-[11px] gap-0.5"
                   >
                     <span>הבא</span>
                     <ChevronLeft size={13} />

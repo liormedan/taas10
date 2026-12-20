@@ -241,7 +241,7 @@ export const InteractiveDiagram: React.FC<InteractiveDiagramProps> = ({
                   <text x="320" y="46" textAnchor="middle" fill="#fff7df" fontSize="15" fontWeight="700">
                     אור אין סוף פשוט
                   </text>
-                  <text x="320" y="346" textAnchor="middle" fill="#593708" fontSize="14" fontWeight="600">
+                  <text x="320" y="346" textAnchor="middle" fill="#3d2403" fontSize="16" fontWeight="700">
                     הכל ממולא באחדות אחת שווה — ללא ראש, ללא סוף וללא חלל
                   </text>
                 </g>
